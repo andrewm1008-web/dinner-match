@@ -279,7 +279,26 @@ enum Brand {
     static let basil = Color(red: 0.184, green: 0.62, blue: 0.267)
     static let saffron = Color(red: 0.949, green: 0.663, blue: 0.0)
 
+    /// The one display face: heavy, condensed, upright.
     static func display(_ size: CGFloat) -> Font {
-        .system(size: size, weight: .black, design: .serif).italic()
+        .system(size: size, weight: .heavy).width(.condensed)
+    }
+}
+
+extension View {
+    /// One light from above: a tight contact shadow plus a soft falloff, no glow.
+    func groundedShadow() -> some View {
+        self.shadow(color: .black.opacity(0.22), radius: 1.5, y: 1)
+            .shadow(color: .black.opacity(0.14), radius: 18, y: 14)
+    }
+
+    /// A frosted dock: Liquid Glass where the system has it, thick material before.
+    @ViewBuilder func glassDock() -> some View {
+        if #available(iOS 26, *) {
+            self.glassEffect(.regular.interactive(), in: Capsule())
+        } else {
+            self.background(.thickMaterial, in: Capsule())
+                .overlay(Capsule().strokeBorder(.white.opacity(0.25), lineWidth: 0.5))
+        }
     }
 }

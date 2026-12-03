@@ -86,7 +86,7 @@ struct ShoppingView: View {
                             .background(store.verdict(for: r.id) == .up ? Brand.saffron : Brand.tomato, in: RoundedRectangle(cornerRadius: 9))
                         VStack(alignment: .leading, spacing: 1) {
                             Text(r.name).font(.subheadline.weight(.semibold))
-                            Text("\(r.ingredients?.count ?? 0) ingredients\(r.ingredientsFrom == "typical" ? " · typical, not from the video" : "")")
+                            Text("\(r.ingredients?.count ?? 0) ingredients\(r.ingredientsFrom == "typical" ? ", typical for the dish" : "")")
                                 .font(.caption).foregroundStyle(.secondary)
                         }
                         Spacer()
@@ -135,7 +135,7 @@ struct ShoppingView: View {
                         }
                     }
                     if line.recipes.count > 1 {
-                        Text(line.recipes.joined(separator: " · ")).font(.caption).foregroundStyle(.tertiary).lineLimit(1)
+                        Text("For " + ListFormatter.localizedString(byJoining: line.recipes)).font(.caption).foregroundStyle(.tertiary).lineLimit(1)
                     }
                 }
             }
@@ -205,7 +205,7 @@ struct IngredientsCard: View {
             let on = store.onList(recipe.id)
             VStack(alignment: .leading, spacing: 10) {
                 HStack {
-                    Text("Ingredients").font(.headline)
+                    Text("Ingredients").font(Brand.display(24))
                     Spacer()
                     Text("\(list.count)").font(.subheadline).foregroundStyle(.secondary)
                 }
@@ -213,10 +213,9 @@ struct IngredientsCard: View {
                     Label("The video doesn’t list them, so these are the usual ingredients for this dish.", systemImage: "info.circle")
                         .font(.footnote).foregroundStyle(.secondary)
                 }
-                VStack(alignment: .leading, spacing: 6) {
+                VStack(alignment: .leading, spacing: 8) {
                     ForEach(list, id: \.self) { ing in
                         HStack(alignment: .firstTextBaseline) {
-                            Text("•").foregroundStyle(Brand.tomato)
                             Text(ing.item.prefix(1).uppercased() + ing.item.dropFirst())
                             Spacer()
                             Text(ing.qty).foregroundStyle(.secondary).font(.subheadline)
@@ -232,9 +231,9 @@ struct IngredientsCard: View {
                 .buttonStyle(.bordered).tint(Brand.basil)
                 .sensoryFeedback(.success, trigger: on)
             }
-            .padding(16)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 16))
+            .padding(.top, 20)
+            .overlay(alignment: .top) { Divider() }
         }
     }
 }

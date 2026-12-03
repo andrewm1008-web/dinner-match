@@ -130,20 +130,22 @@ struct DiscoverView: View {
     }
 
     private func buttons(enabled: Bool) -> some View {
-        HStack(spacing: 20) {
-            RoundButton(symbol: "arrow.uturn.backward", color: Brand.saffron, size: 50, label: "Undo") {
+        HStack(spacing: 14) {
+            RoundButton(symbol: "arrow.uturn.backward", color: Brand.saffron, size: 48, label: "Undo") {
                 withAnimation(.snappy) {
                     if let r = store.undo() { show("Back: \(r.name)") }
                 }
             }
             .disabled(store.history.isEmpty)
-            RoundButton(symbol: "xmark", color: Brand.tomato, size: 68, label: "Skip") { decideTop(.no) }
+            RoundButton(symbol: "xmark", color: Brand.tomato, size: 60, label: "Skip") { decideTop(.no) }
                 .disabled(!enabled)
-            RoundButton(symbol: "star.fill", color: Brand.saffron, size: 50, label: "Cook tonight") { decideTop(.up) }
+            RoundButton(symbol: "star.fill", color: Brand.saffron, size: 48, label: "Cook tonight") { decideTop(.up) }
                 .disabled(!enabled)
-            RoundButton(symbol: "heart.fill", color: Brand.basil, size: 68, label: "Save") { decideTop(.yes) }
+            RoundButton(symbol: "heart.fill", color: Brand.basil, size: 60, label: "Save") { decideTop(.yes) }
                 .disabled(!enabled)
         }
+        .padding(8)
+        .glassDock()
     }
 
     private func decideTop(_ v: Verdict) {
@@ -235,7 +237,7 @@ struct SwipeCard: View {
         }
         .background(Color(.secondarySystemGroupedBackground))
         .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
-        .shadow(color: .black.opacity(0.18), radius: 14, y: 8)
+        .groundedShadow()
         .overlay(alignment: .top) { stamps }
         .contentShape(Rectangle())
         .offset(drag)
@@ -252,7 +254,7 @@ struct SwipeCard: View {
     private var info: some View {
         HStack(alignment: .center, spacing: 12) {
             VStack(alignment: .leading, spacing: 4) {
-                Text(recipe.name).font(Brand.display(21)).lineLimit(2).minimumScaleFactor(0.85)
+                Text(recipe.name).font(Brand.display(26)).tracking(-0.3).lineLimit(2).minimumScaleFactor(0.8)
                 Text("@\(recipe.user)").font(.subheadline.weight(.semibold)).foregroundStyle(.secondary).lineLimit(1)
                 HStack(spacing: 12) {
                     Label(recipe.plays.compact, systemImage: "play.fill")
@@ -333,8 +335,7 @@ struct RoundButton: View {
                 .font(.system(size: size * 0.38, weight: .bold))
                 .foregroundStyle(color)
                 .frame(width: size, height: size)
-                .background(Color(.secondarySystemGroupedBackground), in: Circle())
-                .shadow(color: .black.opacity(0.15), radius: 8, y: 3)
+                .background(color.opacity(0.14), in: Circle())
                 .opacity(enabled ? 1 : 0.35)
         }
         .buttonStyle(PressStyle())

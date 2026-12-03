@@ -28,32 +28,50 @@ struct OnboardingView: View {
     }
 
     private var welcome: some View {
-        VStack(spacing: 20) {
-            Spacer()
-            ZStack {
-                Circle().fill(.white.opacity(0.95)).frame(width: 190, height: 190)
-                Circle().fill(.white).frame(width: 150, height: 150).shadow(color: .black.opacity(0.12), radius: 6, y: 4)
-                Image(systemName: "heart.fill").font(.system(size: 64)).foregroundStyle(Brand.basil)
-            }
-            Text("Dinner Match").font(Brand.display(44))
-            Text("Swipe through the dinners TikTok can’t stop making, and keep the ones you’d actually cook.")
-                .font(.title3).multilineTextAlignment(.center).padding(.horizontal, 32)
-            Spacer(); Spacer()
+        VStack(spacing: 0) {
+            Spacer(minLength: 24)
+            WelcomeHero()
+            Text("The dinners TikTok can’t stop making. Keep the ones you’d cook.")
+                .font(.title3.weight(.medium))
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.horizontal, 24).padding(.top, 28)
+            Spacer(minLength: 24); Spacer(minLength: 24)
         }
     }
 
     private var gestures: some View {
-        VStack(alignment: .leading, spacing: 22) {
+        VStack(alignment: .leading, spacing: 0) {
             Spacer()
-            Text("How it works").font(Brand.display(36))
-            Gesture(symbol: "arrow.right", title: "Swipe right to save", detail: "It goes on your shortlist.")
-            Gesture(symbol: "arrow.left", title: "Swipe left to skip", detail: "Changed your mind? Tap undo.")
-            Gesture(symbol: "arrow.up", title: "Swipe up for tonight", detail: "Opens the full video and recipe.")
-            Gesture(symbol: "speaker.wave.2.fill", title: "Tap the clip for sound", detail: "Each card plays a 12-second taste.")
+            Text("How it works").font(Brand.display(52)).tracking(-0.5)
+                .padding(.bottom, 28)
+            Grid(alignment: .leadingFirstTextBaseline, horizontalSpacing: 20, verticalSpacing: 0) {
+                rule
+                step("Right", "Save it", "It goes on your shortlist.")
+                rule
+                step("Left", "Skip it", "Changed your mind? Tap undo.")
+                rule
+                step("Up", "Cook it tonight", "Opens the full video and recipe.")
+                rule
+                step("Tap", "Turn the sound on", "Each card plays a 12-second taste.")
+            }
             Spacer(); Spacer()
         }
-        .padding(.horizontal, 32)
+        .padding(.horizontal, 24)
     }
+
+    private func step(_ move: String, _ title: String, _ detail: String) -> some View {
+        GridRow {
+            Text(move).font(Brand.display(30)).frame(width: 78, alignment: .leading)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title).font(.headline)
+                Text(detail).font(.subheadline).opacity(0.8)
+            }
+        }
+        .padding(.vertical, 14)
+    }
+
+    /// A full-width hairline; outside a GridRow it spans every column.
+    private var rule: some View { Rectangle().fill(.white.opacity(0.3)).frame(height: 0.5) }
 
     private var videoCheck: some View {
         VStack(spacing: 16) {
@@ -69,16 +87,46 @@ struct OnboardingView: View {
     }
 }
 
-private struct Gesture: View {
-    let symbol: String, title: String, detail: String
+/// Edge-to-edge type with a plate floating in front of it: the app's one piece of decorative motion.
+private struct WelcomeHero: View {
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var lifted = false
+
     var body: some View {
-        HStack(spacing: 16) {
-            Image(systemName: symbol).font(.title2.weight(.bold)).foregroundStyle(Brand.tomato)
-                .frame(width: 52, height: 52).background(.white, in: Circle())
-            VStack(alignment: .leading, spacing: 2) {
-                Text(title).font(.headline)
-                Text(detail).font(.subheadline).opacity(0.85)
-            }
+        VStack(spacing: -14) {
+            word("DINNER")
+            word("MATCH")
         }
+        .padding(.horizontal, 14)
+        .overlay {
+            Plate()
+                .frame(width: 168, height: 168)
+                .offset(y: lifted ? -8 : 4)
+                .rotationEffect(.degrees(lifted ? -4 : 3))
+        }
+        .onAppear {
+            guard !reduceMotion else { return }
+            withAnimation(.easeInOut(duration: 2.6).repeatForever(autoreverses: true)) { lifted = true }
+        }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("Dinner Match")
+    }
+
+    private func word(_ text: String) -> some View {
+        Text(text)
+            .font(Brand.display(240)).tracking(-4)
+            .lineLimit(1).minimumScaleFactor(0.1)
+            .frame(maxWidth: .infinity)
+    }
+}
+
+private struct Plate: View {
+    var body: some View {
+        ZStack {
+            Circle().fill(.white)
+            Circle().strokeBorder(Color.black.opacity(0.06), lineWidth: 1).padding(22)
+            Image(systemName: "heart.fill").font(.system(size: 54)).foregroundStyle(Brand.basil)
+        }
+        .groundedShadow()
     }
 }

@@ -64,10 +64,9 @@ struct ShortlistView: View {
                     .background(tonight ? Brand.saffron : Brand.tomato, in: RoundedRectangle(cornerRadius: 12))
                 VStack(alignment: .leading, spacing: 2) {
                     Text(r.name).font(.body.weight(.semibold)).foregroundStyle(.primary)
-                    Text("@\(r.user) · \(r.plays.compact) plays").font(.footnote).foregroundStyle(.secondary)
+                    Text("@\(r.user), \(r.plays.compact) plays").font(.footnote).foregroundStyle(.secondary)
                 }
                 Spacer()
-                Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary)
             }
         }
         .buttonStyle(.plain)

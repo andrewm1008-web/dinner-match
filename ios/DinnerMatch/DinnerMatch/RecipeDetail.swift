@@ -9,7 +9,7 @@ struct RecipeDetail: View {
         let verdict = store.verdict(for: recipe.id)
         NavigationStack {
             ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
+                VStack(alignment: .leading, spacing: 22) {
                     TikTokPlayer(videoID: recipe.id, mode: .full, interactive: true)
                         .aspectRatio(9 / 16, contentMode: .fit)
                         .frame(maxHeight: 560)
@@ -17,24 +17,22 @@ struct RecipeDetail: View {
                         .background(Color.black)
                         .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
 
-                    if verdict == .up {
-                        Label("Tonight’s dinner", systemImage: "star.fill")
-                            .font(.footnote.weight(.heavy)).foregroundStyle(.black)
-                            .padding(.horizontal, 10).padding(.vertical, 4)
-                            .background(Brand.saffron, in: Capsule())
-                    }
-
                     VStack(alignment: .leading, spacing: 6) {
-                        Text(recipe.name).font(Brand.display(30))
-                        Text("\(recipe.creator) · @\(recipe.user)").font(.subheadline.weight(.semibold)).foregroundStyle(.secondary)
+                        Text(recipe.name).font(Brand.display(44)).tracking(-0.5)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text("By \(recipe.creator), @\(recipe.user)").font(.subheadline.weight(.semibold)).foregroundStyle(.secondary)
                     }
+                    .padding(.top, 8)
 
-                    HStack(spacing: 10) {
-                        Stat(value: recipe.plays.compact, label: "plays")
-                        Stat(value: recipe.likes.compact, label: "likes")
-                        if recipe.seconds > 0 { Stat(value: recipe.seconds.clock, label: "video") }
-                        Stat(value: recipe.category, label: "type")
+                    HStack(alignment: .lastTextBaseline, spacing: 0) {
+                        Stat(value: recipe.plays.compact, label: "Plays")
+                        Stat(value: recipe.likes.compact, label: "Likes")
+                        if recipe.seconds > 0 { Stat(value: recipe.seconds.clock, label: "Video") }
+                        Stat(value: recipe.category, label: "Type")
                     }
+                    .padding(.vertical, 12)
+                    .overlay(alignment: .top) { Divider() }
+                    .overlay(alignment: .bottom) { Divider() }
 
                     HStack(spacing: 10) {
                         Button {
@@ -57,21 +55,21 @@ struct RecipeDetail: View {
 
                     IngredientsCard(recipe: recipe)
 
-                    VStack(alignment: .leading, spacing: 8) {
-                        Text("From the caption").font(.headline)
+                    VStack(alignment: .leading, spacing: 10) {
+                        Text("From the caption").font(Brand.display(24))
                         if recipe.caption.isEmpty {
                             Text("The creator didn’t write the recipe in the caption. Open the video on TikTok for their bio link or comments.")
                                 .foregroundStyle(.secondary)
                         } else {
-                            Text(recipe.caption).textSelection(.enabled)
+                            Text(recipe.caption).textSelection(.enabled).lineSpacing(3)
                         }
                     }
-                    .padding(16)
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 16))
+                    .padding(.top, 20)
+                    .overlay(alignment: .top) { Divider() }
 
                     Link(destination: recipe.tiktokURL) {
-                        Label("Open on TikTok", systemImage: "arrow.up.right.square")
+                        Text("Open on TikTok")
                             .font(.headline).frame(maxWidth: .infinity).frame(height: 50)
                             .background(Brand.tomato, in: Capsule()).foregroundStyle(.white)
                     }
@@ -79,9 +77,9 @@ struct RecipeDetail: View {
                     Text("Video and recipe by @\(recipe.user), shown with TikTok’s embed player.")
                         .font(.footnote).foregroundStyle(.secondary)
                 }
-                .padding(16)
+                .padding(.horizontal, 20).padding(.vertical, 16)
             }
-            .background(Color(.systemGroupedBackground))
+            .background(Color(.systemBackground))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } }
@@ -97,11 +95,10 @@ struct RecipeDetail: View {
 private struct Stat: View {
     let value: String, label: String
     var body: some View {
-        VStack(spacing: 2) {
-            Text(value).font(.subheadline.weight(.bold)).lineLimit(1).minimumScaleFactor(0.7)
+        VStack(alignment: .leading, spacing: 2) {
+            Text(value).font(Brand.display(22)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
             Text(label).font(.caption).foregroundStyle(.secondary)
         }
-        .frame(maxWidth: .infinity).padding(.vertical, 10)
-        .background(Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 12))
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }

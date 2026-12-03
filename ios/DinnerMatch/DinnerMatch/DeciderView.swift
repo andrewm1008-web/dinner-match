@@ -59,7 +59,7 @@ struct DeciderView: View {
             }
             .padding(.horizontal, 24).padding(.vertical, 16)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .background(Color(.systemGroupedBackground))
+            .background(Color(.systemBackground))
             .navigationTitle("Dinner decider")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .topBarTrailing) { Button("Done") { dismiss() } } }
@@ -84,18 +84,18 @@ struct DeciderView: View {
                 .font(.system(size: 44, weight: .bold)).foregroundStyle(.white)
                 .frame(width: 96, height: 96)
                 .background(picked != nil && !spinning ? Brand.basil : Brand.tomato, in: RoundedRectangle(cornerRadius: 26, style: .continuous))
+                .groundedShadow()
                 .contentTransition(.symbolEffect(.replace))
             Text(r?.name ?? "Can’t decide?")
-                .font(Brand.display(32)).multilineTextAlignment(.center)
-                .lineLimit(3).minimumScaleFactor(0.7)
-                .frame(minHeight: 90)
+                .font(Brand.display(48)).tracking(-0.5).multilineTextAlignment(.center)
+                .lineLimit(3).minimumScaleFactor(0.6)
+                .frame(minHeight: 130)
                 .contentTransition(.opacity)
-            Text(r.map { "@\($0.user) · \($0.category)" } ?? "Let the app pick dinner for you.")
+            Text(r.map { "\($0.category) from @\($0.user)" } ?? "Let the app pick dinner for you.")
                 .font(.subheadline.weight(.semibold)).foregroundStyle(.secondary)
         }
         .frame(maxWidth: .infinity)
-        .padding(.vertical, 28).padding(.horizontal, 18)
-        .background(Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 28, style: .continuous))
+        .padding(.vertical, 28)
         .scaleEffect(picked != nil && !spinning ? 1.0 : 0.97)
         .animation(.spring(response: 0.35, dampingFraction: 0.6), value: picked)
     }
@@ -161,7 +161,6 @@ struct DeciderBanner: View {
                     Text(subtitle).font(.subheadline).opacity(0.85)
                 }
                 Spacer()
-                Image(systemName: "chevron.right").font(.footnote.weight(.bold))
             }
             .foregroundStyle(.white)
             .padding(14)
