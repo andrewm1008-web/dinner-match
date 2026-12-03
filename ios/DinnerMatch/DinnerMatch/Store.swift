@@ -60,6 +60,11 @@ final class Store {
     /// Which way the top card should fly when it leaves. Set just before a decision.
     var exit: Verdict = .no
 
+    /// Told about every swipe change (nil verdict = undone), so a partner can see it.
+    @ObservationIgnored var onSwipe: ((String, Verdict?) -> Void)?
+    /// Told when every swipe is cleared, with what was cleared.
+    @ObservationIgnored var onReset: (([Decision]) -> Void)?
+
     private let key = "dinnerMatch.v2"
     private var loading = true
 
@@ -121,20 +126,27 @@ final class Store {
     func decide(_ id: String, _ verdict: Verdict) {
         history.removeAll { $0.id == id }
         history.append(Decision(id: id, verdict: verdict))
+        onSwipe?(id, verdict)
     }
 
     func set(_ id: String, _ verdict: Verdict) {
         if let i = history.firstIndex(where: { $0.id == id }) { history[i].verdict = verdict }
         else { history.append(Decision(id: id, verdict: verdict)) }
+        onSwipe?(id, verdict)
     }
 
     @discardableResult
     func undo() -> Recipe? {
         guard let last = history.popLast() else { return nil }
+        onSwipe?(last.id, nil)
         return recipe(last.id)
     }
 
-    func startOver() { history.removeAll() }
+    func startOver() {
+        let old = history
+        history.removeAll()
+        onReset?(old)
+    }
 
     func add(_ recipe: Recipe) {
         mine.removeAll { $0.id == recipe.id }
