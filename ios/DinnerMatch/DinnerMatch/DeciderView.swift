@@ -3,11 +3,10 @@ import SwiftUI
 /// "Can't decide?" Shuffles through saved dinners and lands on one.
 struct DeciderView: View {
     @Environment(Store.self) private var store
-    @Environment(Partner.self) private var partner
     @Environment(\.dismiss) private var dismiss
 
     enum Source: String, CaseIterable, Identifiable {
-        case matches = "Matches", shortlist = "Shortlist", tonight = "Tonight"
+        case shortlist = "Shortlist", tonight = "Tonight"
         var id: String { rawValue }
     }
 
@@ -21,16 +20,13 @@ struct DeciderView: View {
     init(start: Source = .shortlist) { _source = State(initialValue: start) }
 
     private var sources: [Source] {
-        var list: [Source] = []
-        if partner.paired { list.append(.matches) }
-        list.append(.shortlist)
+        var list: [Source] = [.shortlist]
         if !store.tonight.isEmpty { list.append(.tonight) }
         return list
     }
 
     private var pool: [Recipe] {
         switch source {
-        case .matches: partner.matches(with: store.history).compactMap { store.recipe($0) }
         case .shortlist: store.tonight + store.saved
         case .tonight: store.tonight
         }
@@ -50,11 +46,8 @@ struct DeciderView: View {
                 Spacer(minLength: 0)
 
                 if pool.isEmpty {
-                    ContentUnavailableView(source == .matches ? "No matches yet" : "Nothing saved yet",
-                                           systemImage: "dice",
-                                           description: Text(source == .matches
-                                                             ? "Once you and your partner save the same dinner, it can be picked here."
-                                                             : "Swipe right on a few dinners first."))
+                    ContentUnavailableView("Nothing saved yet", systemImage: "dice",
+                                           description: Text("Swipe right on a few dinners first."))
                 } else {
                     card
                     Text(caption).font(.subheadline).foregroundStyle(.secondary)
@@ -177,5 +170,14 @@ struct DeciderBanner: View {
         .buttonStyle(PressStyle())
         .listRowInsets(EdgeInsets())
         .listRowBackground(Color.clear)
+    }
+}
+
+struct PillLabel: View {
+    let text: String, symbol: String
+    var body: some View {
+        Label(text, systemImage: symbol)
+            .font(.headline).frame(maxWidth: .infinity).frame(height: 50)
+            .background(Brand.tomato, in: Capsule()).foregroundStyle(.white)
     }
 }
