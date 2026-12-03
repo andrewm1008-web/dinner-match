@@ -8,6 +8,7 @@ struct TogetherView: View {
     @State private var editingName = false
     @State private var nameDraft = ""
     @State private var codeDraft = ""
+    @State private var deciding = false
     @FocusState private var focused: Field?
 
     private enum Field { case name, code }
@@ -53,6 +54,7 @@ struct TogetherView: View {
                 Text("You both keep your own shortlists. Shared matches disappear.")
             }
             .sheet(item: $detail) { RecipeDetail(recipe: $0) }
+            .sheet(isPresented: $deciding) { DeciderView(start: .matches) }
             .task { await partner.sync(history: store.history) }
         }
     }
@@ -186,6 +188,11 @@ struct TogetherView: View {
                         .font(.footnote).foregroundStyle(.secondary)
                 }
                 .frame(maxWidth: .infinity).padding(.vertical, 8)
+            }
+        }
+        if matches.count > 1 {
+            Section {
+                DeciderBanner(title: "Pick tonight’s dinner", subtitle: "Choose one of your \(matches.count) matches") { deciding = true }
             }
         }
         Section(matches.isEmpty ? "Matches" : "Matches · \(matches.count)") {

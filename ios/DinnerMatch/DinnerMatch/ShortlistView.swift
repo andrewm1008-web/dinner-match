@@ -4,6 +4,7 @@ struct ShortlistView: View {
     @Environment(Store.self) private var store
     @State private var detail: Recipe?
     @State private var confirmReset = false
+    @State private var deciding = false
 
     var body: some View {
         NavigationStack {
@@ -13,6 +14,11 @@ struct ShortlistView: View {
                                            systemImage: "heart",
                                            description: Text("Swipe right on a dish to save it here. Swipe up for tonight."))
                         .listRowBackground(Color.clear)
+                }
+                if store.shortlistCount > 1 {
+                    Section {
+                        DeciderBanner(title: "Can’t decide?", subtitle: "Let the app pick from your \(store.shortlistCount) saves") { deciding = true }
+                    }
                 }
                 if !store.tonight.isEmpty {
                     Section("Tonight") { ForEach(store.tonight) { row($0, tonight: true) } }
@@ -41,6 +47,7 @@ struct ShortlistView: View {
                 Text("Every recipe goes back in the deck. TikToks you added stay.")
             }
             .sheet(item: $detail) { RecipeDetail(recipe: $0) }
+            .sheet(isPresented: $deciding) { DeciderView(start: .shortlist) }
         }
     }
 
