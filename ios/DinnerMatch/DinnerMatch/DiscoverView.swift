@@ -11,8 +11,8 @@ struct DiscoverView: View {
         @Bindable var store = store
         let deck = store.deck
         VStack(spacing: 0) {
-            header(count: deck.count)
-            filters
+            header
+            filters(count: deck.count)
             ZStack {
                 if deck.isEmpty {
                     EmptyDeck(saved: store.shortlistCount) { store.startOver() }
@@ -57,13 +57,10 @@ struct DiscoverView: View {
         }
     }
 
-    private func header(count: Int) -> some View {
-        HStack(alignment: .firstTextBaseline) {
+    private var header: some View {
+        HStack(alignment: .center) {
             Text("Dinner Match").font(Brand.display(32)).foregroundStyle(.white)
             Spacer()
-            Text(count == 1 ? "1 left" : "\(count) left")
-                .font(.subheadline.weight(.semibold)).foregroundStyle(.white.opacity(0.85))
-                .monospacedDigit()
             Button { adding = true } label: {
                 Image(systemName: "plus").font(.headline).foregroundStyle(Brand.tomato)
                     .frame(width: 36, height: 36).background(.white, in: Circle())
@@ -77,23 +74,58 @@ struct DiscoverView: View {
         .background(Brand.tomato.ignoresSafeArea(edges: .top))
     }
 
-    private var filters: some View {
-        @Bindable var store = store
-        return ScrollView(.horizontal, showsIndicators: false) {
-            HStack(spacing: 8) {
-                ForEach(store.categories, id: \.self) { cat in
-                    let on = store.category == cat
-                    Button(cat) { withAnimation(.snappy) { store.category = cat } }
-                        .font(.subheadline.weight(.semibold))
-                        .padding(.horizontal, 14).frame(height: 34)
-                        .foregroundStyle(on ? Brand.tomato : .white)
-                        .background(on ? .white : .clear, in: Capsule())
-                        .overlay(Capsule().strokeBorder(.white.opacity(on ? 0 : 0.7), lineWidth: 1.5))
-                }
+    /// Recipes not yet swiped in a category, for the menu's counts.
+    private func remaining(in category: String) -> Int {
+        let decided = Set(store.history.map(\.id))
+        return store.all.filter { r in
+            guard !decided.contains(r.id) else { return false }
+            switch category {
+            case "All": return true
+            case Store.addedByYou: return r.isMine
+            default: return r.category == category
             }
-            .padding(.horizontal, 16)
-            .padding(.bottom, 12)
+        }.count
+    }
+
+    private func symbol(for category: String) -> String {
+        switch category {
+        case "All": "square.grid.2x2.fill"
+        case Store.addedByYou: "person.crop.circle.badge.plus"
+        default: Recipe(id: "", user: "", name: "", category: category, creator: "", caption: "", plays: 0, likes: 0, seconds: 0).symbol
         }
+    }
+
+    private func filters(count: Int) -> some View {
+        @Bindable var store = store
+        return HStack {
+            Menu {
+                Picker("Category", selection: $store.category.animation(.snappy)) {
+                    ForEach(store.categories, id: \.self) { cat in
+                        Label("\(cat == "All" ? "All dinners" : cat) (\(remaining(in: cat)))", systemImage: symbol(for: cat))
+                            .tag(cat)
+                    }
+                }
+            } label: {
+                HStack(spacing: 8) {
+                    Image(systemName: symbol(for: store.category)).font(.subheadline)
+                    Text(store.category == "All" ? "All dinners" : store.category)
+                        .font(.subheadline.weight(.bold))
+                    Image(systemName: "chevron.down").font(.caption.weight(.bold))
+                }
+                .foregroundStyle(Brand.tomato)
+                .padding(.horizontal, 14).frame(height: 36)
+                .background(.white, in: Capsule())
+                .contentShape(Capsule())
+            }
+            .accessibilityLabel("Category: \(store.category == "All" ? "All dinners" : store.category)")
+            Spacer()
+            Text(count == 1 ? "1 left" : "\(count) left")
+                .font(.subheadline.weight(.semibold)).foregroundStyle(.white.opacity(0.85))
+                .monospacedDigit()
+                .contentTransition(.numericText())
+        }
+        .padding(.horizontal, 16)
+        .padding(.bottom, 12)
         .background(Brand.tomato)
     }
 
