@@ -79,6 +79,15 @@ final class Store {
     /// Which way the top card should fly when it leaves. Set just before a decision.
     var exit: Verdict = .no
 
+    /// Recipes downloaded from the website that weren't in the app when it was built.
+    private(set) var fetched: [Recipe] = []
+    /// Videos the last refresh brought in; they go to the top of the deck.
+    private(set) var newlyAdded: Set<String> = []
+    /// A shuffled order for the deck after a refresh; empty means most-played first.
+    private var rank: [String: Int] = [:]
+    static let feedURL = URL(string: "https://andrewm1008-web.github.io/dinner-match/recipes.json")!
+    private let feedKey = "dinnerMatch.feed"
+
     private let key = "dinnerMatch.v2"
     private var loading = true
 
@@ -100,6 +109,10 @@ final class Store {
             ticked = Set(saved.ticked ?? [])
             extras = saved.extras ?? []
         }
+        if let data = UserDefaults.standard.data(forKey: feedKey),
+           let list = try? JSONDecoder().decode([Recipe].self, from: data) {
+            fetched = list
+        }
         loading = false
     }
 
@@ -110,7 +123,27 @@ final class Store {
         if let data = try? JSONEncoder().encode(saved) { UserDefaults.standard.set(data, forKey: key) }
     }
 
-    var all: [Recipe] { mine + bundled }
+    var all: [Recipe] { mine + fetched + bundled }
+
+    /// Downloads the latest recipe list, adds any new videos and shuffles the deck.
+    /// Returns how many new videos it found.
+    @MainActor
+    func refresh() async throws -> Int {
+        var request = URLRequest(url: Self.feedURL, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 15)
+        request.setValue("no-cache", forHTTPHeaderField: "Cache-Control")
+        let (data, response) = try await URLSession.shared.data(for: request)
+        guard (response as? HTTPURLResponse)?.statusCode == 200 else { throw URLError(.badServerResponse) }
+        let list = try JSONDecoder().decode([Recipe].self, from: data)
+        let known = Set(bundled.map(\.id)).union(mine.map(\.id))
+        let before = Set(all.map(\.id))
+        let extra = list.filter { !known.contains($0.id) }
+        let added = extra.filter { !before.contains($0.id) }
+        fetched = extra
+        if let encoded = try? JSONEncoder().encode(extra) { UserDefaults.standard.set(encoded, forKey: feedKey) }
+        newlyAdded = Set(added.map(\.id))
+        rank = Dictionary(uniqueKeysWithValues: all.map(\.id).shuffled().enumerated().map { ($1, $0) })
+        return added.count
+    }
 
     func recipe(_ id: String) -> Recipe? { all.first { $0.id == id } }
 
@@ -132,7 +165,14 @@ final class Store {
         case Self.addedByYou: filtered = fresh.filter(\.isMine)
         default: filtered = fresh.filter { $0.category == category }
         }
-        return filtered.sorted { ($0.isMine ? 1 : 0, $0.plays) > ($1.isMine ? 1 : 0, $1.plays) }
+        if rank.isEmpty {
+            return filtered.sorted { ($0.isMine ? 1 : 0, $0.plays) > ($1.isMine ? 1 : 0, $1.plays) }
+        }
+        // After a refresh: your own first, then the new videos, then a fresh shuffle.
+        func key(_ r: Recipe) -> (Int, Int, Int) {
+            (r.isMine ? 0 : 1, newlyAdded.contains(r.id) ? 0 : 1, rank[r.id] ?? Int.max)
+        }
+        return filtered.sorted { key($0) < key($1) }
     }
 
     var tonight: [Recipe] { history.filter { $0.verdict == .up }.compactMap { recipe($0.id) } }

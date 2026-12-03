@@ -6,6 +6,7 @@ struct DiscoverView: View {
     @State private var adding = false
     @State private var toast: String?
     @State private var busy = false
+    @State private var refreshing = false
 
     var body: some View {
         @Bindable var store = store
@@ -58,15 +59,24 @@ struct DiscoverView: View {
     }
 
     private var header: some View {
-        HStack(alignment: .center) {
+        ZStack {
             Text("Dinner Match").font(Brand.display(32)).foregroundStyle(.white)
-            Spacer()
-            Button { adding = true } label: {
-                Image(systemName: "plus").font(.headline).foregroundStyle(Brand.tomato)
-                    .frame(width: 36, height: 36).background(.white, in: Circle())
+            HStack {
+                Button(action: refresh) {
+                    Image(systemName: "arrow.clockwise").font(.headline).foregroundStyle(Brand.tomato)
+                        .rotationEffect(.degrees(refreshing ? 360 : 0))
+                        .animation(refreshing ? .linear(duration: 0.8).repeatForever(autoreverses: false) : .default, value: refreshing)
+                        .frame(width: 36, height: 36).background(.white, in: Circle())
+                }
+                .disabled(refreshing)
+                .accessibilityLabel("Get new videos")
+                Spacer()
+                Button { adding = true } label: {
+                    Image(systemName: "plus").font(.headline).foregroundStyle(Brand.tomato)
+                        .frame(width: 36, height: 36).background(.white, in: Circle())
+                }
+                .accessibilityLabel("Add a TikTok")
             }
-            .accessibilityLabel("Add a TikTok")
-            .padding(.leading, 6)
         }
         .padding(.horizontal, 16)
         .padding(.top, 6)
@@ -130,22 +140,45 @@ struct DiscoverView: View {
     }
 
     private func buttons(enabled: Bool) -> some View {
-        HStack(spacing: 14) {
+        HStack(spacing: 0) {
             RoundButton(symbol: "arrow.uturn.backward", color: Brand.saffron, size: 48, label: "Undo") {
                 withAnimation(.snappy) {
                     if let r = store.undo() { show("Back: \(r.name)") }
                 }
             }
+            .frame(maxWidth: .infinity)
             .disabled(store.history.isEmpty)
             RoundButton(symbol: "xmark", color: Brand.tomato, size: 60, label: "Skip") { decideTop(.no) }
+                .frame(maxWidth: .infinity)
                 .disabled(!enabled)
             RoundButton(symbol: "star.fill", color: Brand.saffron, size: 48, label: "Cook tonight") { decideTop(.up) }
+                .frame(maxWidth: .infinity)
                 .disabled(!enabled)
             RoundButton(symbol: "heart.fill", color: Brand.basil, size: 60, label: "Save") { decideTop(.yes) }
+                .frame(maxWidth: .infinity)
                 .disabled(!enabled)
         }
         .padding(8)
         .glassDock()
+        .padding(.horizontal, 16)
+    }
+
+    private func refresh() {
+        refreshing = true
+        Task {
+            do {
+                let added = try await store.refresh()
+                withAnimation(.snappy) { refreshing = false }
+                switch added {
+                case 0: show("No new videos yet. Deck shuffled.")
+                case 1: show("1 new video added")
+                default: show("\(added) new videos added")
+                }
+            } catch {
+                refreshing = false
+                show("Couldn’t get new videos. Check your connection.")
+            }
+        }
     }
 
     private func decideTop(_ v: Verdict) {
