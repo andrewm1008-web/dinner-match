@@ -4,4 +4,8 @@ Swipe through viral TikTok dinner recipes, Tinder-style. Each card plays a short
 
 ## iOS app
 
-`ios/DinnerMatch/DinnerMatch.xcodeproj` is a SwiftUI app that shows the same page in a web view, with haptics on each swipe and TikTok links opening in the TikTok app or Safari. Open it in Xcode, pick your iPhone or a simulator, and press Run.
+`ios/DinnerMatch/DinnerMatch.xcodeproj` is a native SwiftUI app: a swipe deck of TikTok recipe clips (played through TikTok's official embed player), a shortlist with a Tonight section, recipe pages with the creator's caption, onboarding, dark mode and adding your own TikTok links. Open it in Xcode, pick a simulator, and press Run.
+
+## Recipes
+
+`recipes.json` lists 78 viral TikTok dinner recipes with their captions and play counts, read from each video's public page. Both the website and the app use it.
