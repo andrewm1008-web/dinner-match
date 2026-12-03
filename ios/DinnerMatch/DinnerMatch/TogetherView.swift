@@ -1,22 +1,26 @@
 import SwiftUI
-import AuthenticationServices
 
 struct TogetherView: View {
     @Environment(Store.self) private var store
     @Environment(Partner.self) private var partner
-    @Environment(\.colorScheme) private var scheme
     @State private var detail: Recipe?
     @State private var confirmLeave = false
     @State private var editingName = false
     @State private var nameDraft = ""
+    @State private var codeDraft = ""
+    @FocusState private var focused: Field?
+
+    private enum Field { case name, code }
 
     var body: some View {
         NavigationStack {
             List {
-                if !partner.signedIn {
-                    signInSection
+                if !partner.configured {
+                    notReadySection
+                } else if !partner.hasName {
+                    nameSection
                 } else if !partner.paired {
-                    inviteSection
+                    pairSection
                 } else {
                     pairedSection
                 }
@@ -27,15 +31,12 @@ struct TogetherView: View {
             .navigationTitle("Together")
             .refreshable { await partner.sync(history: store.history, force: true) }
             .toolbar {
-                if partner.signedIn {
+                if partner.hasName {
                     ToolbarItem(placement: .topBarTrailing) {
                         Menu {
                             Button("Change my name", systemImage: "pencil") { nameDraft = partner.myName; editingName = true }
                             if partner.paired {
                                 Button("End pairing", systemImage: "person.2.slash", role: .destructive) { confirmLeave = true }
-                            }
-                            Button("Sign out", systemImage: "rectangle.portrait.and.arrow.right", role: .destructive) {
-                                Task { await partner.leave(); partner.signOut() }
                             }
                         } label: { Image(systemName: "ellipsis.circle") }
                     }
@@ -43,7 +44,7 @@ struct TogetherView: View {
             }
             .alert("Your name", isPresented: $editingName) {
                 TextField("Name", text: $nameDraft)
-                Button("Save") { partner.rename(nameDraft) }
+                Button("Save") { Task { await partner.rename(nameDraft) } }
                 Button("Cancel", role: .cancel) {}
             } message: { Text("This is what your partner sees.") }
             .confirmationDialog("End pairing?", isPresented: $confirmLeave, titleVisibility: .visible) {
@@ -56,58 +57,99 @@ struct TogetherView: View {
         }
     }
 
-    private var signInSection: some View {
+    private var hero: some View {
+        VStack(spacing: 10) {
+            HStack(spacing: -14) {
+                Avatar(letter: partner.hasName ? initial(partner.myName) : "Y", color: Brand.tomato)
+                Avatar(letter: "?", color: Brand.basil)
+            }
+            Text(partner.hasName ? "Hi \(partner.myName)" : "Swipe together").font(Brand.display(30))
+            Text("Pair up with your partner or housemate. When you both save the same dinner, it’s a match.")
+                .multilineTextAlignment(.center).foregroundStyle(.secondary)
+        }
+        .frame(maxWidth: .infinity)
+    }
+
+    private var notReadySection: some View {
         Section {
             VStack(spacing: 16) {
-                HStack(spacing: -14) {
-                    Avatar(letter: "Y", color: Brand.tomato)
-                    Avatar(letter: "?", color: Brand.basil)
-                }
-                Text("Swipe together").font(Brand.display(30))
-                Text("Pair up with your partner or housemate. When you both save the same dinner, it’s a match.")
-                    .multilineTextAlignment(.center).foregroundStyle(.secondary)
-                SignInWithAppleButton(.signIn) { request in
-                    request.requestedScopes = [.fullName]
-                } onCompletion: { result in
-                    partner.handleSignIn(result)
-                }
-                .signInWithAppleButtonStyle(scheme == .dark ? .white : .black)
-                .frame(height: 50)
-                Text("Your swipes are shared through iCloud, only with the person you invite.")
+                hero
+                Text("Pairing isn’t switched on in this build yet.")
                     .font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
             }
             .padding(.vertical, 12)
-            .frame(maxWidth: .infinity)
         }
     }
 
-    private var inviteSection: some View {
+    private var nameSection: some View {
         Section {
             VStack(spacing: 16) {
-                HStack(spacing: -14) {
-                    Avatar(letter: initial(partner.myName), color: Brand.tomato)
-                    Avatar(letter: "+", color: Brand.basil)
-                }
-                Text("Hi \(partner.myName)").font(Brand.display(30))
-                Text("Send your partner an invite. Once they open it in Dinner Match, you’ll see each other’s saves.")
-                    .multilineTextAlignment(.center).foregroundStyle(.secondary)
-                if partner.working {
-                    ProgressView().frame(height: 50)
-                } else {
-                    Button {
-                        Task { await partner.invite(history: store.history) }
-                    } label: {
-                        Label("Create invite link", systemImage: "link")
-                            .font(.headline).frame(maxWidth: .infinity).frame(height: 50)
-                            .background(Brand.tomato, in: Capsule()).foregroundStyle(.white)
-                    }
+                hero
+                TextField("Your first name", text: $nameDraft)
+                    .textContentType(.givenName)
+                    .submitLabel(.continue)
+                    .focused($focused, equals: .name)
+                    .onSubmit(saveName)
+                    .padding(.horizontal, 16).frame(height: 50)
+                    .background(Color(.tertiarySystemFill), in: Capsule())
+                Button(action: saveName) { PillLabel(text: "Continue", symbol: "arrow.right") }
                     .buttonStyle(.plain)
-                }
-                Text("Got an invite? Just open the link on this phone.")
+                    .disabled(nameDraft.trimmingCharacters(in: .whitespaces).isEmpty)
+                Text("No account needed. Your partner sees this name.")
                     .font(.footnote).foregroundStyle(.secondary)
             }
             .padding(.vertical, 12)
-            .frame(maxWidth: .infinity)
+        }
+    }
+
+    private func saveName() {
+        Task { await partner.rename(nameDraft) }
+        focused = nil
+    }
+
+    @ViewBuilder private var pairSection: some View {
+        Section {
+            VStack(spacing: 16) {
+                hero
+                if partner.working {
+                    ProgressView().frame(height: 50)
+                } else {
+                    Button { Task { await partner.create(history: store.history) } } label: {
+                        PillLabel(text: "Get a pairing code", symbol: "person.2.fill")
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+            .padding(.vertical, 12)
+        }
+        Section {
+            HStack(spacing: 10) {
+                TextField("ABC234", text: $codeDraft)
+                    .font(.title3.monospaced().weight(.bold))
+                    .textInputAutocapitalization(.characters)
+                    .autocorrectionDisabled()
+                    .focused($focused, equals: .code)
+                    .submitLabel(.join)
+                    .onSubmit(joinCode)
+                    .onChange(of: codeDraft) { _, new in
+                        let clean = Partner.clean(new)
+                        if clean != new { codeDraft = clean }
+                    }
+                Button("Join", action: joinCode)
+                    .font(.headline)
+                    .disabled(codeDraft.count != 6 || partner.working)
+            }
+        } header: {
+            Text("Got a code from your partner?")
+        }
+    }
+
+    private func joinCode() {
+        guard codeDraft.count == 6 else { return }
+        focused = nil
+        Task {
+            await partner.join(code: codeDraft, history: store.history)
+            if partner.paired { codeDraft = "" }
         }
     }
 
@@ -123,15 +165,27 @@ struct TogetherView: View {
                     Text(partner.partnerName.map { "You & \($0)" } ?? "Waiting for your partner").font(.headline)
                     Text(partner.hasPartner
                          ? "\(matches.count) match\(matches.count == 1 ? "" : "es") · they’ve swiped \(partner.partnerSwipes.count)"
-                         : "They haven’t joined yet.")
+                         : "They haven’t joined yet. Pull down to check.")
                         .font(.subheadline).foregroundStyle(.secondary)
                 }
             }
-            if partner.role == .owner, let url = partner.shareURL, !partner.hasPartner {
-                ShareLink(item: url, subject: Text("Dinner Match"),
-                          message: Text("Swipe on dinner with me: open this in Dinner Match")) {
-                    Label("Send the invite", systemImage: "paperplane.fill")
+        }
+        if !partner.hasPartner, let code = partner.code {
+            Section {
+                VStack(spacing: 12) {
+                    Text("Your pairing code").font(.subheadline).foregroundStyle(.secondary)
+                    Text(code)
+                        .font(.system(size: 44, weight: .black, design: .monospaced))
+                        .tracking(6)
+                        .textSelection(.enabled)
+                    ShareLink(item: "Swipe on dinner with me in Dinner Match. Open the Together tab and enter the code \(code)") {
+                        PillLabel(text: "Send the code", symbol: "paperplane.fill")
+                    }
+                    .buttonStyle(.plain)
+                    Text("Your partner enters it in their Together tab.")
+                        .font(.footnote).foregroundStyle(.secondary)
                 }
+                .frame(maxWidth: .infinity).padding(.vertical, 8)
             }
         }
         Section(matches.isEmpty ? "Matches" : "Matches · \(matches.count)") {
@@ -160,6 +214,15 @@ struct TogetherView: View {
     }
 
     private func initial(_ name: String) -> String { name.first.map { String($0).uppercased() } ?? "?" }
+}
+
+struct PillLabel: View {
+    let text: String, symbol: String
+    var body: some View {
+        Label(text, systemImage: symbol)
+            .font(.headline).frame(maxWidth: .infinity).frame(height: 50)
+            .background(Brand.tomato, in: Capsule()).foregroundStyle(.white)
+    }
 }
 
 struct Avatar: View {

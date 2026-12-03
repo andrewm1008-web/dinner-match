@@ -113,7 +113,6 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Support/Info.plist;
-				CODE_SIGN_ENTITLEMENTS = Support/DinnerMatch.entitlements;
 				INFOPLIST_KEY_CFBundleDisplayName = "Dinner Match";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.food-and-drink";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -142,7 +141,6 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Support/Info.plist;
-				CODE_SIGN_ENTITLEMENTS = Support/DinnerMatch.entitlements;
 				INFOPLIST_KEY_CFBundleDisplayName = "Dinner Match";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.food-and-drink";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;

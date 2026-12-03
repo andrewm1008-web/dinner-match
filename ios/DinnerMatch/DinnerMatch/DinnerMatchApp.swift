@@ -1,9 +1,7 @@
 import SwiftUI
-import CloudKit
 
 @main
 struct DinnerMatchApp: App {
-    @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @State private var store = Store()
     @State private var partner = Partner()
 
@@ -17,43 +15,10 @@ struct DinnerMatchApp: App {
         }
     }
 
-    /// Sends every swipe to the partner, and hands invite links to the partner model.
+    /// Sends every swipe to the partner.
     private func connect() {
         store.onSwipe = { id, verdict in Task { await partner.record(id, verdict) } }
         store.onReset = { old in Task { await partner.clearMine(old) } }
-        ShareInbox.shared.handler = { metadata in
-            Task { await partner.accept(metadata, history: store.history) }
-        }
-        partner.checkCredential()
-    }
-}
-
-/// Invite links (CloudKit shares) arrive through the scene delegate.
-final class ShareInbox {
-    static let shared = ShareInbox()
-    var handler: ((CKShare.Metadata) -> Void)? {
-        didSet { if let pending, let handler { handler(pending); self.pending = nil } }
-    }
-    private var pending: CKShare.Metadata?
-
-    func receive(_ metadata: CKShare.Metadata) {
-        if let handler { handler(metadata) } else { pending = metadata }
-    }
-}
-
-final class AppDelegate: NSObject, UIApplicationDelegate {
-    func application(_ application: UIApplication, configurationForConnecting session: UISceneSession,
-                     options: UIScene.ConnectionOptions) -> UISceneConfiguration {
-        let config = UISceneConfiguration(name: nil, sessionRole: session.role)
-        config.delegateClass = SceneDelegate.self
-        if let metadata = options.cloudKitShareMetadata { ShareInbox.shared.receive(metadata) }
-        return config
-    }
-}
-
-final class SceneDelegate: NSObject, UIWindowSceneDelegate {
-    func windowScene(_ windowScene: UIWindowScene, userDidAcceptCloudKitShareWith metadata: CKShare.Metadata) {
-        ShareInbox.shared.receive(metadata)
     }
 }
 

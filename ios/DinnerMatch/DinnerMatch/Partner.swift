@@ -1,197 +1,170 @@
 import SwiftUI
 import Observation
-import CloudKit
-import AuthenticationServices
 
-/// Pairs two people so their swipes meet.
-///
-/// Identity comes from Sign in with Apple. Swipes travel through iCloud:
-/// whoever invites creates a "Couple" zone in their private CloudKit database
-/// and shares it; the partner accepts the link and reads and writes the same
-/// zone through their shared database. A recipe both people saved is a match.
+/// Where the pairing database lives. Fill these in from your Supabase project:
+/// Project Settings → API → Project URL, and the "anon" / publishable key.
+enum Backend {
+    static let projectURL = ""
+    static let anonKey = ""
+
+    static var baseURL: URL? {
+        #if DEBUG
+        // For testing against a server on this Mac:
+        // xcrun simctl spawn booted defaults write com.andrewm1008.DinnerMatch backendURL http://localhost:8787
+        if let override = UserDefaults.standard.string(forKey: "backendURL"), !override.isEmpty {
+            return URL(string: override)
+        }
+        #endif
+        return projectURL.isEmpty ? nil : URL(string: projectURL)
+    }
+}
+
+/// Pairs two people with a six-character code so their swipes meet.
+/// A recipe both people saved (or picked for tonight) is a match.
 @Observable
 @MainActor
 final class Partner {
-    static let containerID = "iCloud.com.andrewm1008.DinnerMatch"
-    private static let zoneName = "Couple"
-    private static let recordType = "Swipe"
-
-    enum Role: String, Codable { case owner, participant }
-
     // Saved between launches.
-    private(set) var appleUserID: String?
+    private(set) var memberID = UUID()
     private(set) var myName = ""
-    private(set) var role: Role?
-    private(set) var zoneOwner: String?
+    private(set) var code: String?
     private(set) var partnerName: String?
     private(set) var partnerSwipes: [String: Verdict] = [:]
+    /// Some swipes didn't reach the server yet; send everything on the next sync.
+    private var dirty = false
 
     // Live state.
-    private(set) var shareURL: URL?
     private(set) var working = false
     var problem: String?
     /// A recipe that just became a match, for the celebration overlay.
     var celebrate: String?
 
-    var signedIn: Bool { appleUserID != nil }
-    var paired: Bool { role != nil }
-    var hasPartner: Bool { partnerName != nil || !partnerSwipes.isEmpty }
+    var configured: Bool { Backend.baseURL != nil }
+    var hasName: Bool { !myName.isEmpty }
+    var paired: Bool { code != nil }
+    var hasPartner: Bool { partnerName != nil }
 
-    private let key = "dinnerMatch.partner.v1"
+    private let key = "dinnerMatch.partner.v2"
     private var lastSync = Date.distantPast
-    private var container: CKContainer { CKContainer(identifier: Self.containerID) }
 
     private struct Saved: Codable {
-        var appleUserID: String?, myName: String, role: Role?, zoneOwner: String?
-        var partnerName: String?, partnerSwipes: [String: Verdict]
+        var memberID: UUID, myName: String, code: String?, partnerName: String?
+        var partnerSwipes: [String: Verdict], dirty: Bool
     }
 
     init() {
         if let data = UserDefaults.standard.data(forKey: key),
            let s = try? JSONDecoder().decode(Saved.self, from: data) {
-            appleUserID = s.appleUserID; myName = s.myName; role = s.role; zoneOwner = s.zoneOwner
-            partnerName = s.partnerName; partnerSwipes = s.partnerSwipes
+            memberID = s.memberID; myName = s.myName; code = s.code
+            partnerName = s.partnerName; partnerSwipes = s.partnerSwipes; dirty = s.dirty
+        } else {
+            persist()
         }
     }
 
     private func persist() {
-        let s = Saved(appleUserID: appleUserID, myName: myName, role: role, zoneOwner: zoneOwner,
-                      partnerName: partnerName, partnerSwipes: partnerSwipes)
+        let s = Saved(memberID: memberID, myName: myName, code: code, partnerName: partnerName,
+                      partnerSwipes: partnerSwipes, dirty: dirty)
         if let data = try? JSONEncoder().encode(s) { UserDefaults.standard.set(data, forKey: key) }
     }
 
-    // MARK: Sign in with Apple
-
-    func handleSignIn(_ result: Result<ASAuthorization, Error>) {
-        switch result {
-        case .success(let auth):
-            guard let cred = auth.credential as? ASAuthorizationAppleIDCredential else { return }
-            appleUserID = cred.user
-            // Apple shares the name only the first time someone signs in.
-            if let given = cred.fullName?.givenName, !given.isEmpty { myName = given }
-            if myName.isEmpty { myName = "Me" }
-            problem = nil
-            persist()
-        case .failure(let error):
-            if (error as? ASAuthorizationError)?.code == .canceled { return }
-            problem = "Sign in with Apple didn’t finish. \(error.localizedDescription)"
-        }
-    }
-
-    /// Signs out if the person stopped using Sign in with Apple for this app in Settings.
-    func checkCredential() {
-        guard let id = appleUserID else { return }
-        ASAuthorizationAppleIDProvider().getCredentialState(forUserID: id) { state, _ in
-            Task { @MainActor in
-                if state == .revoked || state == .notFound { self.signOut() }
-            }
-        }
-    }
-
-    func rename(_ name: String) {
-        let n = name.trimmingCharacters(in: .whitespaces)
+    func rename(_ name: String) async {
+        let n = String(name.trimmingCharacters(in: .whitespacesAndNewlines).prefix(40))
         guard !n.isEmpty else { return }
         myName = n
         persist()
-    }
-
-    func signOut() {
-        appleUserID = nil
-        myName = ""
-        forgetPairing()
+        if let code { _ = try? await call("dm_join", ["p_code": code, "p_member": memberID.uuidString, "p_name": n, "p_create": false]) }
     }
 
     // MARK: Pairing
 
-    private var zoneID: CKRecordZone.ID? {
-        guard let zoneOwner else { return nil }
-        return CKRecordZone.ID(zoneName: Self.zoneName, ownerName: zoneOwner)
+    /// Letters and digits that can't be mixed up (no 0/O, 1/I/L).
+    private static let alphabet = Array("ABCDEFGHJKMNPQRSTUVWXYZ23456789")
+
+    static func clean(_ text: String) -> String {
+        String(text.uppercased().filter { alphabet.contains($0) }.prefix(6))
     }
 
-    private var database: CKDatabase {
-        role == .participant ? container.sharedCloudDatabase : container.privateCloudDatabase
-    }
-
-    /// Creates the shared zone and an invite link to send to a partner.
-    func invite(history: [Decision]) async {
-        guard signedIn else { return }
+    /// Starts a new pair and returns its code to send to the partner.
+    func create(history: [Decision]) async {
         working = true; defer { working = false }
         do {
-            let zone = CKRecordZone(zoneName: Self.zoneName)
-            let db = container.privateCloudDatabase
-            _ = try await db.modifyRecordZones(saving: [zone], deleting: [])
-            let share = CKShare(recordZoneID: zone.zoneID)
-            share[CKShare.SystemFieldKey.title] = "Dinner Match with \(myName)" as CKRecordValue
-            // Anyone holding the link can join, so the invite works from any chat app.
-            share.publicPermission = .readWrite
-            let result = try await db.modifyRecords(saving: [share], deleting: [])
-            if case .success(let saved as CKShare)? = result.saveResults[share.recordID] { shareURL = saved.url }
-            else { shareURL = share.url }
-            role = .owner
-            zoneOwner = CKCurrentUserDefaultName
-            problem = nil
-            persist()
-            await upload(history)
+            for _ in 0..<5 {
+                let candidate = String((0..<6).map { _ in Self.alphabet.randomElement()! })
+                let answer = try await join(candidate, create: true)
+                if answer == "taken" { continue }
+                guard answer == "ok" else { problem = message(for: answer); return }
+                code = candidate; partnerName = nil; partnerSwipes = [:]; problem = nil
+                persist()
+                await upload(history)
+                return
+            }
+            problem = "Couldn’t make a code. Try again."
         } catch {
             problem = describe(error)
         }
     }
 
-    /// Called when the partner opens an invite link.
-    func accept(_ metadata: CKShare.Metadata, history: [Decision]) async {
+    /// Joins the pair someone else started.
+    func join(code typed: String, history: [Decision]) async {
+        let candidate = Self.clean(typed)
+        guard candidate.count == 6 else { problem = "Codes are 6 letters and numbers."; return }
         working = true; defer { working = false }
         do {
-            _ = try await container.accept(metadata)
-            role = .participant
-            zoneOwner = metadata.share.recordID.zoneID.ownerName
-            if let name = metadata.ownerIdentity.nameComponents?.givenName { partnerName = name }
-            problem = nil
+            let answer = try await join(candidate, create: false)
+            guard answer == "ok" else { problem = message(for: answer); return }
+            code = candidate; partnerSwipes = [:]; problem = nil
             persist()
             await upload(history)
-            await sync(history: history, force: true)
+            await sync(history: history, force: true, quiet: true)
         } catch {
             problem = describe(error)
         }
     }
 
-    /// Ends the pairing. The inviter deletes the zone; the partner leaves it.
+    private func join(_ code: String, create: Bool) async throws -> String {
+        let data = try await call("dm_join", ["p_code": code, "p_member": memberID.uuidString,
+                                              "p_name": myName, "p_create": create])
+        return (try? JSONDecoder().decode(String.self, from: data)) ?? "error"
+    }
+
+    private func message(for answer: String) -> String {
+        switch answer {
+        case "not_found": "No pair with that code. Check it with your partner."
+        case "full": "That code already has two people."
+        case "bad_code": "Codes are 6 letters and numbers."
+        default: "Something went wrong. Try again."
+        }
+    }
+
+    /// Ends the pairing and deletes your swipes from the server.
     func leave() async {
-        if let zoneID {
+        if let code {
             working = true; defer { working = false }
-            _ = try? await database.modifyRecordZones(saving: [], deleting: [zoneID])
+            _ = try? await call("dm_leave", ["p_code": code, "p_member": memberID.uuidString])
         }
-        forgetPairing()
-    }
-
-    private func forgetPairing() {
-        role = nil; zoneOwner = nil; partnerName = nil; partnerSwipes = [:]; shareURL = nil; celebrate = nil
+        code = nil; partnerName = nil; partnerSwipes = [:]; celebrate = nil; dirty = false; problem = nil
         persist()
     }
 
     // MARK: Swipes
 
-    private func recordID(for recipe: String) -> CKRecord.ID? {
-        guard let zoneID, let me = appleUserID else { return nil }
-        let safe = me.replacingOccurrences(of: ".", with: "_")
-        return CKRecord.ID(recordName: "\(safe)-\(recipe)", zoneID: zoneID)
-    }
-
-    private func makeRecord(_ recipe: String, _ verdict: Verdict) -> CKRecord? {
-        guard let id = recordID(for: recipe), let me = appleUserID else { return nil }
-        let r = CKRecord(recordType: Self.recordType, recordID: id)
-        r["recipe"] = recipe as CKRecordValue
-        r["verdict"] = verdict.rawValue as CKRecordValue
-        r["user"] = me as CKRecordValue
-        r["name"] = myName as CKRecordValue
-        return r
+    private func send(_ swipes: [[String: Any]]) async throws {
+        guard let code, !swipes.isEmpty else { return }
+        for start in stride(from: 0, to: swipes.count, by: 500) {
+            let batch = Array(swipes[start..<min(start + 500, swipes.count)])
+            _ = try await call("dm_swipe", ["p_code": code, "p_member": memberID.uuidString, "p_swipes": batch])
+        }
     }
 
     private func upload(_ history: [Decision]) async {
-        let records = history.compactMap { makeRecord($0.id, $0.verdict) }
-        for start in stride(from: 0, to: records.count, by: 300) {
-            let batch = Array(records[start..<min(start + 300, records.count)])
-            _ = try? await database.modifyRecords(saving: batch, deleting: [], savePolicy: .allKeys)
+        do {
+            try await send(history.map { ["recipe": $0.id, "verdict": $0.verdict.rawValue] })
+            dirty = false
+        } catch {
+            dirty = true
         }
+        persist()
     }
 
     /// Records one swipe (nil means it was undone) and checks for a new match.
@@ -201,60 +174,49 @@ final class Partner {
             celebrate = recipe
         }
         do {
-            if let verdict, let r = makeRecord(recipe, verdict) {
-                _ = try await database.modifyRecords(saving: [r], deleting: [], savePolicy: .allKeys)
-            } else if let id = recordID(for: recipe) {
-                _ = try await database.modifyRecords(saving: [], deleting: [id])
-            }
+            try await send([["recipe": recipe, "verdict": verdict?.rawValue ?? NSNull()]])
         } catch {
-            problem = describe(error)
+            dirty = true
+            persist()
         }
     }
 
+    /// Clears every swipe after "Start over".
     func clearMine(_ history: [Decision]) async {
-        let ids = history.compactMap { recordID(for: $0.id) }
-        for start in stride(from: 0, to: ids.count, by: 300) {
-            _ = try? await database.modifyRecords(saving: [], deleting: Array(ids[start..<min(start + 300, ids.count)]))
-        }
+        guard paired else { return }
+        do { try await send(history.map { ["recipe": $0.id, "verdict": NSNull()] }) }
+        catch { dirty = true; persist() }
     }
 
-    /// Fetches the partner's swipes. Celebrates the first new match found.
-    func sync(history: [Decision], force: Bool = false) async {
-        guard paired, let zoneID, let me = appleUserID else { return }
+    /// Fetches the partner's name and swipes. Celebrates the first new match found.
+    func sync(history: [Decision], force: Bool = false, quiet: Bool = false) async {
+        guard let code else { return }
         if !force, Date().timeIntervalSince(lastSync) < 8 { return }
         lastSync = Date()
+        if dirty { await upload(history) }
         do {
+            let data = try await call("dm_state", ["p_code": code, "p_member": memberID.uuidString])
+            guard let state = try JSONSerialization.jsonObject(with: data, options: .fragmentsAllowed) as? [String: Any] else {
+                // We're no longer in this pair.
+                self.code = nil; partnerName = nil; partnerSwipes = [:]
+                problem = "That pairing has ended."
+                persist()
+                return
+            }
             var theirs: [String: Verdict] = [:]
-            var name: String?
-            var token: CKServerChangeToken?
-            var more = true
-            while more {
-                let changes = try await database.recordZoneChanges(inZoneWith: zoneID, since: token)
-                for (_, result) in changes.modificationResultsByID {
-                    guard case .success(let mod) = result else { continue }
-                    let r = mod.record
-                    guard r.recordType == Self.recordType, let user = r["user"] as? String, user != me,
-                          let recipe = r["recipe"] as? String, let raw = r["verdict"] as? String,
-                          let v = Verdict(rawValue: raw) else { continue }
-                    theirs[recipe] = v
-                    if let n = r["name"] as? String, !n.isEmpty { name = n }
-                }
-                token = changes.changeToken
-                more = changes.moreComing
+            for (recipe, raw) in state["swipes"] as? [String: String] ?? [:] {
+                if let v = Verdict(rawValue: raw) { theirs[recipe] = v }
             }
             let mine = Set(history.filter { $0.verdict != .no }.map(\.id))
             let before = Set(partnerSwipes.filter { $0.value != .no }.keys)
             let after = Set(theirs.filter { $0.value != .no }.keys)
-            if let fresh = after.subtracting(before).intersection(mine).first, !before.isEmpty || !mine.isEmpty {
+            if !quiet, let fresh = after.subtracting(before).intersection(mine).first {
                 celebrate = fresh
             }
             partnerSwipes = theirs
-            if let name { partnerName = name }
+            partnerName = (state["partner"] as? String).flatMap { $0.isEmpty ? nil : $0 }
             problem = nil
             persist()
-        } catch let error as CKError where error.code == .zoneNotFound || error.code == .userDeletedZone {
-            problem = "Your partner ended the pairing."
-            forgetPairing()
         } catch {
             problem = describe(error)
         }
@@ -264,13 +226,33 @@ final class Partner {
         history.filter { $0.verdict != .no && (partnerSwipes[$0.id].map { $0 != .no } ?? false) }.map(\.id)
     }
 
+    // MARK: Network
+
+    private struct ServerError: LocalizedError {
+        let status: Int
+        var errorDescription: String? { "The server answered \(status)." }
+    }
+
+    private func call(_ function: String, _ body: [String: Any]) async throws -> Data {
+        guard let base = Backend.baseURL else { throw URLError(.badURL) }
+        var request = URLRequest(url: base.appending(path: "rest/v1/rpc/\(function)"))
+        request.httpMethod = "POST"
+        request.timeoutInterval = 15
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.setValue(Backend.anonKey, forHTTPHeaderField: "apikey")
+        request.setValue("Bearer \(Backend.anonKey)", forHTTPHeaderField: "Authorization")
+        request.httpBody = try JSONSerialization.data(withJSONObject: body)
+        let (data, response) = try await URLSession.shared.data(for: request)
+        let status = (response as? HTTPURLResponse)?.statusCode ?? 0
+        guard (200..<300).contains(status) else { throw ServerError(status: status) }
+        return data.isEmpty ? Data("null".utf8) : data
+    }
+
     private func describe(_ error: Error) -> String {
-        if let ck = error as? CKError {
-            switch ck.code {
-            case .notAuthenticated: return "Sign in to iCloud in Settings to pair up."
-            case .networkUnavailable, .networkFailure: return "No connection. Your swipes will sync when you’re back online."
-            case .quotaExceeded: return "Your iCloud storage is full."
-            case .permissionFailure: return "iCloud isn’t set up for this app yet."
+        if let url = error as? URLError {
+            switch url.code {
+            case .notConnectedToInternet, .networkConnectionLost, .timedOut, .cannotConnectToHost, .cannotFindHost:
+                return "No connection. Your swipes will sync when you’re back online."
             default: break
             }
         }
