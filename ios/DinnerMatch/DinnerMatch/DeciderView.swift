@@ -110,7 +110,7 @@ struct DeciderView: View {
     @ViewBuilder private var actions: some View {
         VStack(spacing: 12) {
             if let picked, !spinning {
-                Button { store.set(picked.id, .up); dismiss() } label: {
+                Button { store.set(picked.id, .up); store.addToList(picked.id); dismiss() } label: {
                     PillLabel(text: store.verdict(for: picked.id) == .up ? "It’s tonight’s dinner" : "Cook this tonight", symbol: "star.fill")
                 }
                 .buttonStyle(.plain)

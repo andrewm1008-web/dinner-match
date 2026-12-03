@@ -8,7 +8,50 @@
   "caption": "It’s been almost 2 years since baked feta pasta went viral and this recipe is now a part of our regular dinner rotation. In this version, I’m adding shrimp during the last 5 minutes of cook time to bulk it up with more protein",
   "plays": 11600000,
   "likes": 617900,
-  "seconds": 23
+  "seconds": 23,
+  "ingredients": [
+   {
+    "qty": "200g",
+    "item": "feta",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "400g",
+    "item": "cherry tomatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "300g",
+    "item": "pasta",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "200g",
+    "item": "prawns",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "fresh basil",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7637429806275267863",
@@ -19,7 +62,65 @@
   "caption": "creamy garlic pasta with steak 🔥 ingredients: - 1 ribeye steak Halal® 🥩 - steak seasoning for both sides - 20g butter 🧈 - 2 cloves garlic 🧄 - 300-400g pasta - 1 small onion 🧅 - 5 cloves garlic 🧄 ( crushed ) - 1tsp red chilli flakes 🌶️ - salt & pepper🧂 - 400ml double cream / heavy whipping cream - 1tsp oregano / Italian herbs 🌿 - 2tsp paprika - cheddar cheese 🧀",
   "plays": 7800000,
   "likes": 325800,
-  "seconds": 78
+  "seconds": 78,
+  "ingredients": [
+   {
+    "qty": "1",
+    "item": "ribeye steak",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "steak seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "20g",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "7 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "400g",
+    "item": "pasta",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "400ml",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "Italian herbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "2 tsp",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "cheddar",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7455413566879911201",
@@ -30,7 +131,65 @@
   "caption": "CHICKEN & CHORIZO ONE PAN RICE 20 min 1 pan dinner for 605 cals Ingredients for four: - 1 diced onion - 2tbsp tomato puree - 400g diced chicken breast - 140g diced chorizo - 400-500ml stock (you want double the amount of water to uncooked rice) - 260g rice - 3 crushed garlic cloves - Tbsp smoked paprika, garlic granules and onion granules - 80g reduced fat grated cheese Firstly fry off your onion, and chorizo. After a few mins add your garlic and fry for 30 secs. Then add in your chicken, garlic granules and paprika once your chicken has some colour all over. Then add in the tomato puree. Add in your uncooked rice, stir for another minute or so and then add your stock, bring this to a boil. ",
   "plays": 13700000,
   "likes": 413500,
-  "seconds": 62
+  "seconds": 62,
+  "ingredients": [
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "400g",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "140g",
+    "item": "chorizo",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "500ml",
+    "item": "chicken stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "260g",
+    "item": "rice",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "3 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "smoked paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic granules",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "onion granules",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "80g",
+    "item": "cheddar",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7624245891632811286",
@@ -41,7 +200,80 @@
   "caption": "These Viral Chicken Tortilla Kebabs are crispy outside and juicy inside. Just layer, cut and bake — easy and delicious! Perfect for dinner, snacks or parties. You have to try this! Ingredients: 550 g chicken mince 1 onion (finely chopped & squeezed) 1 red bell pepper (finely chopped & squeezed) Parsley 2 garlic cloves 1 tbsp sour cream Salt & black pepper Mozzarella Flour tortillas Butter sauce: 30 g butter 1 tbsp oil 1 tsp paprika 1 tsp tomato paste 1 garlic clove Chili flakes Salt Parsley A little water Garlic dip: 100 g yogurt 1 tbsp mayonnaise 1 garlic clove Salt Pepper Parsley Instructions: Mix chicken with onion, bell pepper, parsley, garlic, sour cream and spices. Spread about 125 g f",
   "plays": 4300000,
   "likes": 106900,
-  "seconds": 20
+  "seconds": 20,
+  "ingredients": [
+   {
+    "qty": "550g",
+    "item": "chicken mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "red peppers",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "4 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "sour cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "flour tortillas",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "30g",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1 tsp",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 tsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "100g",
+    "item": "Greek yoghurt",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "mayonnaise",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7691340241692658975",
@@ -52,7 +284,95 @@
   "caption": "cheeseburger wraps 🌯🍔 ingredients you’ll need: 1 small onion diced 1 tbsp minced garlic 1 lb ground beef seasonings: paprika, chili powder, garlic powder, onion powder, salt, and black pepper 1 tbsp tomato paste 1/2 cup of water 2-3 tbsp worcestershire grilled onions- olive oil 2 tbsp butter 1 small onion diced salt burger sauce- 3 tbsp mayo 2 tbsp ketchup 1 tbsp yellow mustard 1-2 tsp relish 1/2 tbsp worcestershire seasonings: salt, pepper, and paprika flour tortillas shredded cheese garlic butter parsley",
   "plays": 29500000,
   "likes": 3100000,
-  "seconds": 60
+  "seconds": 60,
+  "ingredients": [
+   {
+    "qty": "2",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1 lb",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "chilli powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "onion powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "Worcestershire sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "3 tbsp",
+    "item": "mayonnaise",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "ketchup",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "yellow mustard",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "relish",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "flour tortillas",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "grated cheese",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7707446852798549279",
@@ -63,7 +383,65 @@
   "caption": "30-Minute Garlic Butter Steak Bites & Potatoes 🥩🥔🧄 If you need a quick and easy dinner idea, you have to try these garlic butter steak bites and potatoes! The potatoes are perfectly seasoned and crispy, and the steak is juicy, tender, and tossed in the most delicious garlic butter. And the best part? You can have dinner on the table in about 30 minutes! 🤤 RECIPE BELOW ⬇️ Potatoes: * 4 russet potatoes, diced * 2 tbsp olive oil * 1 tsp each: salt, garlic powder, onion powder, paprika & Italian seasoning * ½ tsp black pepper Steak: * 1½ lbs sirloin tip steak, cubed * 1 tsp olive oil * 1–2 tsp Montreal steak seasoning * 1 tbsp oil for cooking * 2 tbsp butter * 3 cloves garlic, minced * Fresh par",
   "plays": 8500000,
   "likes": 741200,
-  "seconds": 61
+  "seconds": 61,
+  "ingredients": [
+   {
+    "qty": "4",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "onion powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "Italian herbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1.5 lb",
+    "item": "sirloin steak",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "steak seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "3 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7454685641255816490",
@@ -74,7 +452,90 @@
   "caption": "Creamy Pesto Chicken Pasta Bake ✨ My most viral recipe of 2024! What a year it’s been. I’m truly so grateful for all the love and support you’ve shown me this year. Cheers to a delicious 2025! Here’s how to make it: 1lb pasta of choice 1/2 cup sun-dried tomatoes + oil 1lb chicken 1 tbsp butter 1/2 yellow onion, diced Salt and pepper, to taste 1 tsp red pepper flakes (to taste) 1 tsp smoked paprika (to taste) 1 tsp oregano (to taste) 6-8 cloves of garlic, minced (to taste) 2 cups heavy cream (room temp) 1-2 cups cooked broccoli 2 handfuls spinach 6-8 oz freshly shredded parmesan cheese (divided) 8 oz freshly shredded mozzarella (divided) 1/2 cup pesto, to taste (I recommend Costco brand) Pars",
   "plays": 9500000,
   "likes": 257300,
-  "seconds": 38
+  "seconds": 38,
+  "ingredients": [
+   {
+    "qty": "1 lb",
+    "item": "pasta",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "1/2 cup",
+    "item": "sun-dried tomatoes",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 lb",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1/2",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "smoked paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "oregano",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "8 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 cups",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1 head",
+    "item": "broccoli",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 handfuls",
+    "item": "spinach",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "170g",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "225g",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1/2 cup",
+    "item": "pesto",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7566366487997418774",
@@ -85,7 +546,70 @@
   "caption": "slow cooked beef brisket filled giant yorkshire 🫶🏼🍂 Ingredients: Beef brisket 1 onion 2 bay leaves 2 sprigs of rosemary Salt & pepper 1/3 cup red wine 1/2 cup gravy granules - Slow cook on low for 7 hours. Take the beef out and shred. Add the wine and granules to the slow cooker, stir and add shredded beef back in. Mash: 5 potatoes 50g butter 30ml milk Salt & pepper - Boil peeled and chopped potatoes until soft, mash then add in butter, milk and seasoning - then mash again until smooth Honey roasted carrots: 4 carrots Drizzle of oil 30ml honey - Add chopped carrots to oil, drizzle in honey and roast for 1 hour on 190 Aunt Bessie giant Yorkshire",
   "plays": 2800000,
   "likes": 115500,
-  "seconds": 60
+  "seconds": 60,
+  "ingredients": [
+   {
+    "qty": "1",
+    "item": "beef brisket",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2",
+    "item": "bay leaves",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "fresh rosemary",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1/3 cup",
+    "item": "red wine",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1/2 cup",
+    "item": "gravy granules",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "5",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "50g",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "30ml",
+    "item": "milk",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "4",
+    "item": "carrots",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "30ml",
+    "item": "honey",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "giant Yorkshire puddings",
+    "aisle": "Frozen"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7573809045639925022",
@@ -96,7 +620,60 @@
   "caption": "lemon pepper chicken skewers 🍋🔥 Ingredients chicken breast olive oil lemon juice minced garlic onion powder garlic powder paprika lemon pepper seasoning Air fry at 400F for 12 minutes, flip the chicken and air fry for another 10 minutes. butter sauce 1 stick of softened butter lemon juice garlic powder onion powder paprika lemon pepper seasoning make sure to brush the butter sauce on the chicken skewer while it’s still hot",
   "plays": 3800000,
   "likes": 208300,
-  "seconds": 52
+  "seconds": 52,
+  "ingredients": [
+   {
+    "qty": "",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2",
+    "item": "lemons",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "onion powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "lemon pepper seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 stick",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "wooden skewers",
+    "aisle": "Other"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7693246089503313182",
@@ -107,7 +684,80 @@
   "caption": "Lasagna Soup 🫦😛. Your sign to make this perfect recipe for this cozy season, hot or cold outside honestly. Tip: Use less noodles or more broth If you want it more soupy, Ingredients: • 1/2 white diced onion • 6-8 minced garlic cloves • 1/2 Ib ground beef • 1/2 lb ground italian sausage • 2 tablespoons tomato paste • 1 container beef broth • 1 jar marinara sauce • 1/2 box of lasagna noodles • 3/4 cup of heavy cream • shredded parmesan cheese • shredded mozerella cheese • chopped fresh parsley • seasonings: salt, pepper, garlic powder & italian seasoning •ricotta mixture: ricotta, parmesan, mozzarella & parsley",
   "plays": 2000000,
   "likes": 94200,
-  "seconds": 23
+  "seconds": 23,
+  "ingredients": [
+   {
+    "qty": "1/2",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "8 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1/2 lb",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1/2 lb",
+    "item": "Italian sausage",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 carton",
+    "item": "beef stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 jar",
+    "item": "marinara sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1/2 box",
+    "item": "lasagne sheets",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "3/4 cup",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "ricotta",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "Italian herbs",
+    "aisle": "Herbs, spices & baking"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7579421974976318751",
@@ -118,7 +768,45 @@
   "caption": "Busy Weeknights 🤝 This EASY Dumpling Bake 😍 I get why dumpling bakes have become so viral. This recipe is spicy, savory, and SO easy to make! Grab the detail recipe on my blog today 💕",
   "plays": 4500000,
   "likes": 128900,
-  "seconds": 35
+  "seconds": 35,
+  "ingredients": [
+   {
+    "qty": "1 bag",
+    "item": "frozen dumplings",
+    "aisle": "Frozen"
+   },
+   {
+    "qty": "",
+    "item": "soy sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "chilli crisp",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "sesame oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "spring onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "sesame seeds",
+    "aisle": "Herbs, spices & baking"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7648082062213139726",
@@ -129,7 +817,80 @@
   "caption": "creamy salmon fettuccine 🍣 🍝 ingredients you’ll need: for the salmon- 1 lb salmon kinders garlic butter and herb seasoning smoked paprika black pepper salt parsley olive oil for the pasta- fettuccine pasta 1 shallot diced 1 tbsp minced garlic 1 cup heavy cream Flavors garlic butter seasoning smoked paprika black pepper onion powder freshly grated parmesan lemon zest juice of a lemon 1 tbsp butter splash of pasta water fresh parsley red pepper flakes",
   "plays": 12600000,
   "likes": 1100000,
-  "seconds": 65
+  "seconds": 65,
+  "ingredients": [
+   {
+    "qty": "1 lb",
+    "item": "salmon fillets",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "garlic butter seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "smoked paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "fettuccine",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "1",
+    "item": "shallots",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1 cup",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "onion powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1",
+    "item": "lemons",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7585992931224374550",
@@ -140,7 +901,65 @@
   "caption": "My viral Beef Patties with Creamy Mushroom Sauce & Hasselback Potatoes - the perfect comfort food dish. The whole recipe and instructions is on my instagram foodie_mette❤️",
   "plays": 3000000,
   "likes": 23800,
-  "seconds": 13
+  "seconds": 13,
+  "ingredients": [
+   {
+    "qty": "500g",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "eggs",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "breadcrumbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "250g",
+    "item": "mushrooms",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "200ml",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "beef stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "6",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7673531154124836118",
@@ -151,7 +970,60 @@
   "caption": "Periperi chicken stuffed garlic bread 😍 absolutely delicious easy dinner idea! Full recipe below ⬇️ Ingredients -2 chicken breasts -1 bell pepper -1/2 tsp salt -1/2 tsp Periperi salt -1/2 tsp pepper -1/2 tsp garlic powder -1 1/2 tsp Periperi seasoning -2 tsps Periperi marinade sauce -1 garlic bread -Parmesan -mozzarella -dried parsley Method: -dice your chicken and pepper and place them into a bowl, then add your salt, Periperi salt, pepper, garlic powder, Periperi seasoning and your marinade and mix well -place into a hot pan and leave to cook all the way through -while your chicken is cooking, slice your garlic baguette down the middle to create an opening and place in the oven for 10 minu",
   "plays": 1800000,
   "likes": 72800,
-  "seconds": 62
+  "seconds": 62,
+  "ingredients": [
+   {
+    "qty": "2",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1",
+    "item": "peppers",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "peri-peri salt",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "peri-peri seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "peri-peri sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1",
+    "item": "garlic baguette",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "dried parsley",
+    "aisle": "Herbs, spices & baking"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7522516359050317069",
@@ -162,7 +1034,105 @@
   "caption": "Remaking my viral hot honey tenders with Mac & cheese 🧀 happy 4th! 🇺🇸 Ingredients:- Wet coating: - chicken tenderloins - Onion powder - Garlic powder - Paprika - Cayenne - Salt - Ranch seasoning - Buttermilk - Eggs Dry coating: - flour - Cornstarch - Paprika - Cayenne - Ranch seasoning - Onion powder - Garlic powder - Salt Mac & cheese: - elbow noodles - Butter - Flour - Heavy cream - Evaporated milk - Colby & Monterey Jack cheese - sharp cheddar cheese - Mozzarella cheese - Salt - Onion powder - Garlic powder *bake at 350 F for 15-20mins, broil for 1min Hot honey sauce: - butter - Hot sauce - Franks redhot Hot honey - Honey",
   "plays": 8500000,
   "likes": 673400,
-  "seconds": 63
+  "seconds": 63,
+  "ingredients": [
+   {
+    "qty": "",
+    "item": "chicken tenders",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "onion powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "cayenne",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "ranch seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "buttermilk",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "2",
+    "item": "eggs",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "plain flour",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "cornflour",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "macaroni",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1 tin",
+    "item": "evaporated milk",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "Monterey Jack",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "cheddar",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "hot sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "hot honey",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7455113880390618414",
@@ -173,7 +1143,45 @@
   "caption": "Viral smash burger tacos for our first dinner of 2025 🍔🤌🏼 -",
   "plays": 18500000,
   "likes": 502700,
-  "seconds": 15
+  "seconds": 15,
+  "ingredients": [
+   {
+    "qty": "500g",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "8",
+    "item": "small tortillas",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "cheese slices",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "burger sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "gherkins",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "lettuce",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7548146114130840855",
@@ -184,7 +1192,105 @@
   "caption": "Marry me chicken and chorizo with creamy mash is a meal I could eat every night of the week! Especially during the colder months🥰 Ingredients: 4 chicken breasts 150ml single or double cream Spinach Sun-dried tomatoes 2 chicken breasts 150ml chicken stock Salt Pepper Smoked paprika Chopped garlic Garlic granules Onion powder Onion Pepper Parsley Italian herb seasoning Parmesan Chorizo Tablespoon tomato paste",
   "plays": 805100,
   "likes": 17500,
-  "seconds": 59
+  "seconds": 59,
+  "ingredients": [
+   {
+    "qty": "4",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "150ml",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "spinach",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "sun-dried tomatoes",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "150ml",
+    "item": "chicken stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "smoked paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "garlic granules",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "onion powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "peppers",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "Italian herbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "chorizo",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "milk",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7608292112114715926",
@@ -195,7 +1301,70 @@
   "caption": "Big Mac Tacos 🌮👇🏻 Here’s what you’ll need: Mini tacos El Paso UK Minced beef American cheese slices Big Mac sauce Pickles Shredded lettuce Big Mac Sauce: Mayonnaise Finely diced sweet gherkins White vinegar Yellow mustard Ketchup (optional) Diced white onion Sugar, sweet paprika garlic powder, powder & salt",
   "plays": 8500000,
   "likes": 320500,
-  "seconds": 19
+  "seconds": 19,
+  "ingredients": [
+   {
+    "qty": "",
+    "item": "mini taco shells",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "cheese slices",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "gherkins",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "lettuce",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "mayonnaise",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "white vinegar",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "yellow mustard",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "ketchup",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7551513854912613635",
@@ -206,7 +1375,65 @@
   "caption": "RECIPE - BBQ HONEY GARLIC CHICKEN QUESADILLAS 🍯🤩 Ingredients 🛒 Chicken tenders Red pepper Red onion Fajita seasoning Bbq sauce Honey Cheddar cheese Tortilla wraps Butter Parsley Olive Oil Recipe 👩‍🍳 Chop pepper, onion and parsley finely. Coat chicken tenders in fajita seasoning. Cook chicken, peppers and onion. Remove chicken and shred. Add shredded chicken back into the pan and add bbq sauce, honey & give a good mix. Press tortilla wraps on top of the chicken to coat the wrap in the yummy sauce. Fill wrap with the bbq honey chicken and cheddar cheese and fry on both sides until crispy. Repeat with all of your wraps. Finish off with garlic butter and chopped parsley 🤤",
   "plays": 1500000,
   "likes": 58200,
-  "seconds": 96
+  "seconds": 96,
+  "ingredients": [
+   {
+    "qty": "",
+    "item": "chicken tenders",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1",
+    "item": "red peppers",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "red onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "fajita seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "BBQ sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "honey",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "cheddar",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "flour tortillas",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7610197496089955606",
@@ -217,7 +1444,65 @@
   "caption": "Creamy Paprika Beef Pasta 😍   Big flavour, creamy sauce, proper comfort food!! Recipe makes enough for 4 hungry adults ☺️ Here’s what you’ll need:   400g pasta, I used rigatoni 1 onion, diced 500g minced beef 4 garlic cloves, minced 1 tbsp smoked paprika 1 tbsp tomato paste 1 x 400 g tin of chopped tomatoes 150ml beef stock 150g mascarpone 40g Parmesan, grated, plus extra for serving 10g parsley, chopped Check out my website for the full written recipe! 🙌 Have a go, and let me know how you get on! 🩵",
   "plays": 17700000,
   "likes": 572500,
-  "seconds": 38
+  "seconds": 38,
+  "ingredients": [
+   {
+    "qty": "400g",
+    "item": "rigatoni",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "500g",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "4 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "smoked paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 tin",
+    "item": "chopped tomatoes",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "150ml",
+    "item": "beef stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "150g",
+    "item": "mascarpone",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "40g",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7626804956527447318",
@@ -228,7 +1513,60 @@
   "caption": "Garlic bread smash burgers - save this for your next date night 📌🥰 Ingredients: 300g 5% mince meat 2 brioche burger buns 1 onion 2 tsp honey 2 large potatoes 4 tbsp burger sauce 4 cheese slices 1 tbsp butter Sprinkle of fresh parsley 2 tsp garlic granules - Slice the onion, and add to an oiled pan along with the honey. Fry off until soft and browned, keep stirring so no bits burn - around 15/20 minutes - Combine the mince meat with salt & pepper, and portion into 4 balls. Add to an oiled pan and smash as thin as possible, (I used a pan) then fry off for 7 minutes until cooked through and browned. Add the cheese on top of each burger, take off the heat and pop the lid on to melt. - Chop the p",
   "plays": 3500000,
   "likes": 136300,
-  "seconds": 60
+  "seconds": 60,
+  "ingredients": [
+   {
+    "qty": "300g",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "2",
+    "item": "brioche buns",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 tsp",
+    "item": "honey",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "4 tbsp",
+    "item": "burger sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "4",
+    "item": "cheese slices",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "garlic granules",
+    "aisle": "Herbs, spices & baking"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7650621062496931079",
@@ -239,7 +1577,85 @@
   "caption": "Sheet Pan Garlic Parmesan Chicken and Potatoes 🧄🧈 For ALL of you asking about the app, search “Osta” on the app or Google play store 🫶 Minimal effort, maximum flavor… juicy chicken, crispy potatoes covered in garlicky parmesan butter perfection 🔥 For the potatoes: - 1.5 lbs (680 g) baby potatoes - 1/3 cup butter, melted - 1 cup parmesan cheese - 8 garlic cloves, minced - Seasonings: 2 tsp each of paprika, oregano, garlic powder, salt, black pepper - 3 tbsp olive oil For the chicken: - 6 to 8 chicken thighs, boneless & skinless - Seasonings: 1 tbsp seasoning salt, 1 tbsp paprika, 2 tsp garlic powder, 2 tsp onion powder, 2 tsp italian seasoning, 1 tsp cumin - 1 lemon, juiced - 2 tbsp mayonnais",
   "plays": 1700000,
   "likes": 78600,
-  "seconds": 42
+  "seconds": 42,
+  "ingredients": [
+   {
+    "qty": "680g",
+    "item": "baby potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1/3 cup",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1 cup",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "8 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "oregano",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "8",
+    "item": "chicken thighs",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "seasoning salt",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "onion powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "Italian herbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "cumin",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1",
+    "item": "lemons",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "mayonnaise",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7514818690701888814",
@@ -250,7 +1666,60 @@
   "caption": "Bacon Cheeseburger Pasta!! Full recipe on my website!! 🔥🔥",
   "plays": 4900000,
   "likes": 185300,
-  "seconds": 60
+  "seconds": 60,
+  "ingredients": [
+   {
+    "qty": "400g",
+    "item": "pasta",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "500g",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "6 rashers",
+    "item": "bacon",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "beef stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "milk",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "cheddar",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "gherkins",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "burger sauce",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7659939707710672148",
@@ -261,7 +1730,65 @@
   "caption": "Beef and Broccoli Ramen Noodles",
   "plays": 2600000,
   "likes": 208300,
-  "seconds": 43
+  "seconds": 43,
+  "ingredients": [
+   {
+    "qty": "300g",
+    "item": "beef steak",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1 head",
+    "item": "broccoli",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "3 packs",
+    "item": "ramen noodles",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "",
+    "item": "soy sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "oyster sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "brown sugar",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "ginger",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "cornflour",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "sesame seeds",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "spring onions",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7648353509980605729",
@@ -272,7 +1799,60 @@
   "caption": "The viral crispy sushi taco with homemade sashimi😋🍣 🌮 Thsi was literally better than takeout sushi. A must try recipe!! Full recipe on delicate-kitchen.com, link in bio! . .",
   "plays": 8700000,
   "likes": 1000000,
-  "seconds": 85
+  "seconds": 85,
+  "ingredients": [
+   {
+    "qty": "200g",
+    "item": "sushi-grade salmon",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "sushi rice",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "",
+    "item": "nori sheets",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "rice vinegar",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "mayonnaise",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "sriracha",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1",
+    "item": "avocados",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "cucumber",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "sesame seeds",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "soy sauce",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7447547249720053000",
@@ -283,7 +1863,85 @@
   "caption": "Anna Paul posted this Turkish Pasta and it went viral—so we had to give it a try 🍝 The verdict? Seriously delicious. Recipe from: Your Bite Paul Ingredients: Meat Sauce: -2 tbsp. olive oil -1 yellow onion, diced -2 tsp. each: curry powder, paprika, cumin -salt & pepper to taste -1 lb. ground lamb -3 tbsp. tomato paste Garlic Yogurt: -1 cup Greek yogurt -4 garlic cloves, minced -pinch of salt -juice from half a lemon Paprika Butter: -4 tbsp. butter -1 tbsp. paprika -pinch of salt Other: -1 lb. cooked pasta -sliced cherry tomatoes, feta cheese crumbles, & chopped parsley",
   "plays": 5200000,
   "likes": 143800,
-  "seconds": 39
+  "seconds": 39,
+  "ingredients": [
+   {
+    "qty": "2 tbsp",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "curry powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "cumin",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 lb",
+    "item": "lamb mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "3 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 cup",
+    "item": "Greek yoghurt",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "4 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "lemons",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "4 tbsp",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1 lb",
+    "item": "pasta",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "",
+    "item": "cherry tomatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "feta",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7467649582088932640",
@@ -294,7 +1952,50 @@
   "caption": "Creamy Chicken Fajita Wraps🤤🌯 . . .",
   "plays": 7900000,
   "likes": 398400,
-  "seconds": 66
+  "seconds": 66,
+  "ingredients": [
+   {
+    "qty": "2",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "fajita seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1",
+    "item": "peppers",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "red onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "cream cheese",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "grated cheese",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "flour tortillas",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "sour cream",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7563353503905762582",
@@ -305,7 +2006,80 @@
   "caption": "Cheesy Caramelised Onion & Sausage Mash Bake 😍 There’s just something about sausage & mash that instantly soothes every comfort food craving 👌🏼this one has a rich sweet onion & carrot base, cheesy mash topping (and always thick gravy for me 🤣) pure cosy dinner vibes 👌🏼 Save this for your next cosy dinner 📌 Ingredients (serves 4): For the sausage base 8 reduced-fat pork sausages (can use chicken for higher protein)  2 large red onions, finely sliced 1 large carrot, finely diced 1 tsp chopped garlic ½ tsp dried thyme  Salt  Black pepper  1 tbsp brown sugar (can use honey)  1 tbsp balsamic vinegar 1 tbsp Worcestershire sauce 400ml beef stock  2 tsp beef gravy granules (I use Bisto Best For the ",
   "plays": 1300000,
   "likes": 25000,
-  "seconds": 23
+  "seconds": 23,
+  "ingredients": [
+   {
+    "qty": "8",
+    "item": "pork sausages",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "2",
+    "item": "red onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "carrots",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1 tsp",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "dried thyme",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "brown sugar",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "balsamic vinegar",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "Worcestershire sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "400ml",
+    "item": "beef stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2 tsp",
+    "item": "gravy granules",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "milk",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "cheddar",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7685492996699065614",
@@ -316,7 +2090,75 @@
   "caption": "creamy garlic Parmesan chicken over mashed potatoes🥘🍋🌿 the perfect cozy weeknight dinner✨ recipe: garlic parm sauce🧄 -butter -shallot -garlic -heavy cream -Parmesan -parsley -chives -oregano -paprika -red pepper flakes -salt & pepper",
   "plays": 1600000,
   "likes": 53500,
-  "seconds": 62
+  "seconds": 62,
+  "ingredients": [
+   {
+    "qty": "",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1",
+    "item": "shallots",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "chives",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "oregano",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "milk",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7354083794485366062",
@@ -327,7 +2169,45 @@
   "caption": "Chicken taquitos 🤤😋",
   "plays": 64000000,
   "likes": 3100000,
-  "seconds": 75
+  "seconds": 75,
+  "ingredients": [
+   {
+    "qty": "2",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "cream cheese",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "grated cheese",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "taco seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "corn tortillas",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "salsa",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "sour cream",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7618942237535194390",
@@ -338,7 +2218,80 @@
   "caption": "Hassle back potatoes with creamy Cajun chicken and airfried brocollini . Easy, healthy comfort meal Potato recipe 6 medium potatoes 3 tbsp butter (melted) 2 tbsp olive oil 4–5 cloves garlic (minced) 1½ tsp paprika 1½ tsp onion granules 1½ tsp garlic granules 1 tsp dried parsley Salt & pepper 1–2 tsp all-purpose seasoning Method: Slice each potato thinly (don’t cut all the way through). Mix melted butter, olive oil, garlic, and all seasonings. Brush generously over all 6 potatoes, getting into the layers. Air fry at 180°C for 35–45 mins (depending on size). Brush with extra butter halfway through for that crispy finish. Chicken recipe Ingredients: 1 tbsp olive oil 1½ tsp Cajun seasoning ½ tsp",
   "plays": 36300000,
   "likes": 1600000,
-  "seconds": 61
+  "seconds": 61,
+  "ingredients": [
+   {
+    "qty": "6",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "3 tbsp",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "5 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "onion granules",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic granules",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "dried parsley",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "all-purpose seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "Cajun seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "tenderstem broccoli",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7194523654573526315",
@@ -349,7 +2302,50 @@
   "caption": "Cheesy chicken and bacon potatoes! #######",
   "plays": 30200000,
   "likes": 1100000,
-  "seconds": 43
+  "seconds": 43,
+  "ingredients": [
+   {
+    "qty": "2",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "6 rashers",
+    "item": "bacon",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "baby potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "grated cheese",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "BBQ sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "spring onions",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7628655438912900374",
@@ -360,7 +2356,60 @@
   "caption": "when you want something satisfying but still kinda healthy… this is it😮‍💨 Crispy chicken strips, homemade fries & a spicy greek yoghurt dip🤤✨ who’s making this for dinner this week?👀 For The Chicken: 2 Chicken breast (cut into strips) 1 egg Breadcrumbs Smoked Paprika Oregano Garlic powder Salt Spray oil Method: Add the chicken strips to a bowl, add 1tsp of each of the seasonings listed along with the egg, mix well then coat fully in the breadcrumb mix (season them with the same seasonings) Place in air fryer and lightly spray with oil.Air fry at 190–200°C until golden and crispy (around 12–15 minutes, depending on thickness). Flip halfway for even crispiness. Air Fryer Fries Ingredients: 2 l",
   "plays": 22800000,
   "likes": 1400000,
-  "seconds": 60
+  "seconds": 60,
+  "ingredients": [
+   {
+    "qty": "2",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1",
+    "item": "eggs",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "breadcrumbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "smoked paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "oregano",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "spray oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "Greek yoghurt",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "hot sauce",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7678504059237715231",
@@ -371,7 +2420,70 @@
   "caption": "Tonight for dinner I made Spicy Rigatoni Pasta, Crispy Chicken Cutlets, Garlic Broccolini, Garlic Parmesan Focaccia Bread 😋🍝",
   "plays": 19700000,
   "likes": 4200000,
-  "seconds": 64
+  "seconds": 64,
+  "ingredients": [
+   {
+    "qty": "400g",
+    "item": "rigatoni",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1",
+    "item": "shallots",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "breadcrumbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "2",
+    "item": "eggs",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "tenderstem broccoli",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "focaccia",
+    "aisle": "Bakery"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7567593196314725687",
@@ -382,7 +2494,45 @@
   "caption": "delish",
   "plays": 19000000,
   "likes": 603700,
-  "seconds": 18
+  "seconds": 18,
+  "ingredients": [
+   {
+    "qty": "350g",
+    "item": "spaghetti",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "500g",
+    "item": "passata",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "3 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "4 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "vegetable stock",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7517716032614714646",
@@ -393,7 +2543,70 @@
   "caption": "Crispy Chicken Burger Folded Wrap 😮‍💨 High protein, easy, under 500 cals ✅ Golden crispy chicken, melty cheese and a homemade burger sauce all folded up in a toasted wrap. Perfect for a quick summer dinner 🫶🏼 ‼️Dont forget you can get 50% off my new cookbook ‘20 Minute Low-Cal Kitchen Bangers’ when you pre-order on Waterstones using the code ‘LowCal25’ at checkout 🎉🎉 link is in my bio 🫶🏼 (available until the end of August) Ingredients (serves 2): 2 x 115g chicken breasts flattened  1 tsp garlic granules  1 tsp smoked paprika  1 tsp onion granules  Salt Pepper  ½ egg whisked  30g cornflakes crushed  2 tortilla wraps  2 handfuls of shredded lettuce  2 light cheesy slices Burger sauce:  50g lig",
   "plays": 17800000,
   "likes": 334200,
-  "seconds": 11
+  "seconds": 11,
+  "ingredients": [
+   {
+    "qty": "2",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "garlic granules",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "smoked paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "onion granules",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1",
+    "item": "eggs",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "30g",
+    "item": "cornflakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "2",
+    "item": "flour tortillas",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "lettuce",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2",
+    "item": "cheese slices",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "mayonnaise",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "ketchup",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "gherkins",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7074285351749160235",
@@ -404,7 +2617,55 @@
   "caption": "Red curry noodles",
   "plays": 15100000,
   "likes": 249000,
-  "seconds": 26
+  "seconds": 26,
+  "ingredients": [
+   {
+    "qty": "200g",
+    "item": "rice noodles",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "red curry paste",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 tin",
+    "item": "coconut milk",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1",
+    "item": "peppers",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "soy sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "fish sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1",
+    "item": "limes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "fresh coriander",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7641283455501847830",
@@ -415,7 +2676,90 @@
   "caption": "Homemade cheesy beef panini pockets FILLING: 500g minced beef 1 small onion, diced ½ red bell pepper ½ yellow bell pepper 2 garlic cloves, minced 2 tbsp tomato paste ¼ cup water 2 cups mozzarella Seasonings: Salt, black pepper, smoked paprika, garlic powder, oregano, cayenne, thyme & all-purpose seasoning DOUGH: 3 cups all purpose Flour 1 tbsp Baking powder 1 tsp Salt 1 tbsp Sugar 1/2-1 cup Milk 2 tbsp oil or melted butter Full recipe + detailed step-by-step instructions will be available in my cookbook soon 👀📖✨",
   "plays": 13800000,
   "likes": 720000,
-  "seconds": 60
+  "seconds": 60,
+  "ingredients": [
+   {
+    "qty": "500g",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "red peppers",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "yellow peppers",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2 cups",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "smoked paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "oregano",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "cayenne",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "dried thyme",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "3 cups",
+    "item": "plain flour",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "baking powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "sugar",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 cup",
+    "item": "milk",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7610151750321900821",
@@ -426,7 +2770,50 @@
   "caption": "🎀 LAZY GIRL DINNER 🎀 Episode 8: one pot bacon & broccoli rigatoni 🍝 Ingredients ∙ 5 rashers of bacon, diced ∙ 2 cloves garlic, minced ∙ 2 cups dry rigatoni pasta (or any shape you like) ∙ 2 cups heavy cream ∙ 1 1/2 cups chicken stock ∙ 1/2 tsp salt (and pepper to taste) ∙ 1/4 tsp crushed red chili flakes (if you like a little spice) ∙ 2 cups broccoli florets ∙ 1/4 cup grated Parmesan cheese (plus more for topping) Instructions 1. In a large saucepan or Dutch oven, cook bacon until crispy. Remove and drain on paper towels. Drain fat from the pot, leaving about 1 tablespoon. 2. Add garlic and sauté for 30 seconds. Add uncooked pasta, cream, chicken broth, salt, pepper, and crushed red pepper. ",
   "plays": 12700000,
   "likes": 564100,
-  "seconds": 17
+  "seconds": 17,
+  "ingredients": [
+   {
+    "qty": "5 rashers",
+    "item": "bacon",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "2 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 cups",
+    "item": "rigatoni",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "2 cups",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1.5 cups",
+    "item": "chicken stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "2 cups",
+    "item": "broccoli",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1/4 cup",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7619008349798976790",
@@ -437,7 +2824,45 @@
   "caption": "Creamy Garlic Chicken Wrap 🌯 Full recipe is in my app, link in bio 🔗",
   "plays": 12600000,
   "likes": 702700,
-  "seconds": 83
+  "seconds": 83,
+  "ingredients": [
+   {
+    "qty": "2",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "4 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "flour tortillas",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "lettuce",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "grated cheese",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7548886918738529567",
@@ -448,7 +2873,55 @@
   "caption": "This spicy rigatoni is creamy, cheese, and has the perfect kick. You deserve a quick and easy meal to end the night early! 💕🍝",
   "plays": 11000000,
   "likes": 335900,
-  "seconds": 30
+  "seconds": 30,
+  "ingredients": [
+   {
+    "qty": "300g",
+    "item": "rigatoni",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "1",
+    "item": "shallots",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "150ml",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "fresh basil",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7454270892525260064",
@@ -459,7 +2932,55 @@
   "caption": "One-Pan Chicken & Potatoes 🥘 FULL RECIPE: Ingredients: - 30ml olive oil - 2 tsp minced garlic - 2 tsp chicken seasoning - 1 tsp mixed herbs - 1 tsp paprika - 1 tsp soy sauce - Salt and pepper, to taste - 4 chicken thighs (bone-in, skin-on) - 300g cubed potatoes - 200g green beans Method: 1. Preheat the oven to 200°C (400°F). 2. In a small bowl, combine olive oil, minced garlic, chicken seasoning, paprika, mixed herbs, salt, and pepper to make a marinade. 3. Brush some of the marinade over the chicken thighs, ensuring they are well-coated. 4. In a baking tray, add the cubed potatoes and green beans. Pour over the remaining marinade and toss to coat evenly. 5. Place the chicken thighs on top o",
   "plays": 10800000,
   "likes": 249600,
-  "seconds": 61
+  "seconds": 61,
+  "ingredients": [
+   {
+    "qty": "30ml",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2 tsp",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "chicken seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "mixed herbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "soy sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "4",
+    "item": "chicken thighs",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "300g",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "200g",
+    "item": "green beans",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7575283035663387917",
@@ -470,7 +2991,100 @@
   "caption": "Honey BBQ Chicken Bites + Mac & Cheese = elite comfort combo & perfect for Thanksgiving 🍯🔥🧀 Ingredients:- Chicken: Wet batter: - Chicken tenders, cut into bite size - 1/2 cup buttermilk - 1/4 cup hot sauce - Season with salt, black pepper, garlic powder, onion powder, paprika, cayenne(optional) Dry coating: - 1 cup flour - 1 tbsp cornstarch - Season with salt, black pepper, garlic powder, onion powder, paprika, cayenne(optional) Mac & cheese sauce: - 2 tbsp butter - 1 tbsp minced garlic - 1 tbsp flour - 1 cup heavy cream - 4 oz cream cheese - 12 fl oz evaporated milk - 8 oz sharp cheddar cheese (4 oz for sauce, 4 oz for layering before baking) - 8 oz colby jack cheddar cheese (4 oz for sauce",
   "plays": 9000000,
   "likes": 757300,
-  "seconds": 62
+  "seconds": 62,
+  "ingredients": [
+   {
+    "qty": "",
+    "item": "chicken tenders",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1/2 cup",
+    "item": "buttermilk",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1/4 cup",
+    "item": "hot sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "onion powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 cup",
+    "item": "plain flour",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "cornflour",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "macaroni",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1 cup",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "115g",
+    "item": "cream cheese",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1 tin",
+    "item": "evaporated milk",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "225g",
+    "item": "cheddar",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "225g",
+    "item": "Colby Jack",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "BBQ sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "honey",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7580727098403294486",
@@ -481,7 +3095,75 @@
   "caption": "Hunter’s Chicken Loaded Mash Bowls 😍 Creamy mash loaded with BBQ pulled chicken, melted cheese and crispy bacon 😮‍💨Ready in 30 minutes, packed with protein and ideal for cold nights when you just want some comfort food 💕 You’ll find loads more quick comforting dinners in my brand new cookbook through my bio 🫶🏼 Ingredients (serves 2): For the BBQ pulled chicken: 250g chicken breast  1 tsp smoked paprika  1 tsp garlic granules  1 red onion diced  1 tsp chopped garlic  200ml chicken stock  60g bbq sauce  1 tsp Worcestershire sauce For the mash: 500g Maris Piper potatoes, peeled and chopped 15g lighter butter spread 80ml semi-skimmed milk Salt  Black pepper  For the toppings: 2 streaky bacon ras",
   "plays": 8900000,
   "likes": 241600,
-  "seconds": 18
+  "seconds": 18,
+  "ingredients": [
+   {
+    "qty": "250g",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "smoked paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic granules",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1",
+    "item": "red onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "200ml",
+    "item": "chicken stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "60g",
+    "item": "BBQ sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "Worcestershire sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "500g",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "80ml",
+    "item": "milk",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "2 rashers",
+    "item": "bacon",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "cheddar",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7629084489569832222",
@@ -492,7 +3174,65 @@
   "caption": "Honey Garlic Chicken! 🍯 🧄 Sticky, sweet, garlicky, and comes together so easy… this one’s a weeknight winner every time!! Cook made my recipe the other day and it made me want it all over again!! Serve it over rice with a veggie, so good y’all. Ingredients: • 3 lbs boneless, skinless chicken thighs, cut into bite-size pieces • ½ tbsp garlic salt • 1 tbsp black pepper • ¼ cup cornstarch (plus a little extra if you want more crunch) • 2–3 tbsp vegetable oil (for frying) Sauce: • ½ cup honey • ¼ cup soy sauce • 1 tbsp ginger paste • 2–3 tbsp minced garlic To Finish: • Sesame seeds • Green onions, sliced ⸻ Instructions: 1. Season the chicken In a large bowl, add chicken, garlic salt, black peppe",
   "plays": 8000000,
   "likes": 209600,
-  "seconds": 38
+  "seconds": 38,
+  "ingredients": [
+   {
+    "qty": "3 lb",
+    "item": "chicken thighs",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "garlic salt",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1/4 cup",
+    "item": "cornflour",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "vegetable oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1/2 cup",
+    "item": "honey",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1/4 cup",
+    "item": "soy sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "ginger",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "sesame seeds",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "spring onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "rice",
+    "aisle": "Pasta, rice & noodles"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7574621199519567136",
@@ -503,7 +3243,75 @@
   "caption": "Looks like a $30 restaurant dish 🍲 Creamy Chicken & Gnocchi ■ INGREDIENTS: • 1 lb chicken breast (450 g), cut into bite-size pieces • 1 tbsp olive oil (15 ml) • 1 tbsp butter • 1 small yellow onion, diced (about 1 cup / 120 g) • 3 cloves garlic, minced • 1 cup heavy cream (240 ml) • 1 cup chicken broth (240 ml) • 1 tsp Italian seasoning • ½ cup grated Parmesan (50 g) • 1 lb potato gnocchi (450 g), shelf-stable or fresh • 2 cups fresh spinach (60 g) • salt & black pepper • crushed red pepper, fresh parsley, lemon zest (optional) ■ HOW TO COOK 1. Heat olive oil + butter in a large pan over medium-high (375°F / 190°C). Season chicken with salt and pepper, then cook until golden on all sides, ab",
   "plays": 7600000,
   "likes": 250100,
-  "seconds": 24
+  "seconds": 24,
+  "ingredients": [
+   {
+    "qty": "1 lb",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "3 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1 cup",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1 cup",
+    "item": "chicken stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "Italian herbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "50g",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "450g",
+    "item": "gnocchi",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "60g",
+    "item": "spinach",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1",
+    "item": "lemons",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7211219939175271686",
@@ -514,7 +3322,85 @@
   "caption": "Quick Beef & Cheese Quesadilllas recipe😍. Ingredients: • 500g Lean Beef Mince • Tortillas • Shredded Mozzarella • Maggi Liquid Seasoning • Paprika • Garlic Granules • All Purpose Seasoning • Fajita Seasoning • Crushed Chilli Flakes • Black Pepper • Passata • Parsley • Oregano • Tomato Puree • Ketchup • Hot Sauce • Smokey Sriracha",
   "plays": 7500000,
   "likes": 112900,
-  "seconds": 20
+  "seconds": 20,
+  "ingredients": [
+   {
+    "qty": "500g",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "flour tortillas",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "Maggi seasoning",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic granules",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "all-purpose seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "fajita seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "passata",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "oregano",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "ketchup",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "sriracha",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7681320915841404174",
@@ -525,7 +3411,95 @@
   "caption": "chipotle ground beef tacos 🌮 🌶️ ingredients you’ll need: 1 lb ground beef 1 small onion diced 3-4 cloves of garlic minced seasonings: chili powder, cumin, ground chipotle, garlic powder, onion powder, paprika, salt, and pepper 1 tbsp tomato paste 2 tbsp chipotle peppers in adobo (just the adobo sauce) 1/4 cup of water flour tortillas mozerella cheese avocado oil for frying chipotle mayo: 2 tbsp mayo 2 tbsp sour cream juice of 1/2 a lime 1-2 tbsp chipotle peppers in adobo sauce seasonings: paprika, garlic powder, salt, and black pepper lime and cilantro for garnish",
   "plays": 7200000,
   "likes": 693100,
-  "seconds": 60
+  "seconds": 60,
+  "ingredients": [
+   {
+    "qty": "1 lb",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "4 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "chilli powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "cumin",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "chipotle powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "onion powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 tin",
+    "item": "chipotles in adobo",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "flour tortillas",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "mayonnaise",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "sour cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "2",
+    "item": "limes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "fresh coriander",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7361761903779040545",
@@ -536,7 +3510,50 @@
   "caption": "Anything with sundries tomatoes is a yes from me",
   "plays": 7000000,
   "likes": 139300,
-  "seconds": 24
+  "seconds": 24,
+  "ingredients": [
+   {
+    "qty": "2 tins",
+    "item": "butter beans",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1/2 jar",
+    "item": "sun-dried tomatoes",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "3 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "150ml",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "spinach",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "crusty bread",
+    "aisle": "Bakery"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7584868649622637855",
@@ -547,7 +3564,50 @@
   "caption": "Creamy Tomato Basil Pasta! 🍅🪴 6-8oz pasta (start cooking before sauce) 2 tbsp olive oil 2 garlic cloves 1-2 handfuls fresh basil 2 tbsp tomato paste 1/2 tsp red pepper flakes 1/4 cup heavy cream 1 tbsp butter (optional)",
   "plays": 6400000,
   "likes": 315000,
-  "seconds": 32
+  "seconds": 32,
+  "ingredients": [
+   {
+    "qty": "225g",
+    "item": "pasta",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "fresh basil",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1/4 cup",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "butter",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7693497065078312214",
@@ -558,7 +3618,75 @@
   "caption": "Garlic lemon chicken with green beans & sweet potato mash 🍠 You can find the full written recipe on my Recipe Portal 🙌 Macros per serve: 35g protein 44g fat 61g carbs 10g fibre per serve 🫘 777 calories per serve 💪 Ingredients for 3 portions: For the chicken 🍋 5 Chicken Thight Fillets (Skin-On) 2cm Ginger 3 Cloves of Garlic 1 Tsp Chilli Flakes 1 Tbsp Italian Mixed Herbs 1 Tsp Onion Powder 1 Tbsp Honey 2 Tbsp Olive Oil 1 Lemon (Juiced) For the green beans 🧄 300g Green Beans 2 Cloves of Garlic 1/2 Lemon (Juiced) 15g Salted Butter For the mash 🧈 600g Sweet Potatoes 3 Tbsp Milk 25g Salted Butter How to make the mash: Boil peeled and chopped sweet potato for 15/20 mins until fork-tender, drain, th",
   "plays": 6300000,
   "likes": 253500,
-  "seconds": 36
+  "seconds": 36,
+  "ingredients": [
+   {
+    "qty": "5",
+    "item": "chicken thighs",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "2cm",
+    "item": "ginger",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "5 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "Italian herbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "onion powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "honey",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2",
+    "item": "lemons",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "300g",
+    "item": "green beans",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "40g",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "600g",
+    "item": "sweet potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "3 tbsp",
+    "item": "milk",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7660074557142797589",
@@ -569,7 +3697,75 @@
   "caption": "Lazy Girl Lasagna 🍝 One of my favourite winter dinners. It’s easy, cosy, high in protein, full of flavour and perfect for meal prep. Save this one for your next easy dinner 🤌🏼 Ingredients: 1 tbsp olive oil 1 onion, finely diced 2 tsp minced garlic 500g lean beef mince 750g organic bolognese/ pasta sauce (or make your own) 2 cups chicken stock, plus extra if needed 1 cup ricotta 100g cottage cheese Salt and pepper, to taste Italian Herbs, to taste 170g lasagna sheets 1 cup grated mozzarella Fresh basil and Parmesan, to serve Optional: Add any finely chopped vegetables you like, such as carrot, zucchini or capsicum. Method Heat the olive oil in a large, heavy-based pan over medium heat. Add th",
   "plays": 6000000,
   "likes": 204100,
-  "seconds": 19
+  "seconds": 19,
+  "ingredients": [
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 tsp",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "500g",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "750g",
+    "item": "pasta sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2 cups",
+    "item": "chicken stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 cup",
+    "item": "ricotta",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "100g",
+    "item": "cottage cheese",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "Italian herbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "170g",
+    "item": "lasagne sheets",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "1 cup",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "fresh basil",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7655677616313109782",
@@ -580,7 +3776,60 @@
   "caption": "Cheesy Beef Tacos 🌮🧀 Crispy golden tacos stuffed with seasoned beef, loads of melted cheese, fresh pico de gallo, and a creamy garlic lime sauce. Easy to make & perfect for taco night (Full recipe on my blog / YouTube — link in bio 🫶)",
   "plays": 5800000,
   "likes": 379100,
-  "seconds": 62
+  "seconds": 62,
+  "ingredients": [
+   {
+    "qty": "500g",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "taco seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "corn tortillas",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "grated cheese",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "3",
+    "item": "tomatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "red onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "fresh coriander",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2",
+    "item": "limes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "sour cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7545457474564820246",
@@ -591,7 +3840,70 @@
   "caption": "Garlic Parmesan chicken loaded potato’s 🥔🧄 recipe ⬇️ Ingredients: -1 pack chicken strips -5 medium potato’s -40g cream cheese -50g Parmesan cheese -mozzarella -120ml milk -olive oil -salt -paprika -mixed herbs -garlic powder -minced garlic -onion powder/granules Method: Chop your potato’s up in small cubes and place in a bowl -add 1 1/2 tbsp of oil, 1 tbsp salt, 1 tbsp paprika, 1 tbsp mixed herbs and 1tbsp of garlic powder and mix well -add them to your oven on 200 degrees for 25 minutes, take out half way through and add a little more oil and give them a mix -cut your chicken strips into cubes and place in a bowl -add 1tbsp oil, 1tbsp salt, 1 tbsp minced garlic, 1tbsp paprika, 1tbsp of mixe",
   "plays": 5800000,
   "likes": 253800,
-  "seconds": 78
+  "seconds": 78,
+  "ingredients": [
+   {
+    "qty": "1 pack",
+    "item": "chicken strips",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "5",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "40g",
+    "item": "cream cheese",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "50g",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "120ml",
+    "item": "milk",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "mixed herbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "onion powder",
+    "aisle": "Herbs, spices & baking"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7704757970785062166",
@@ -602,7 +3914,80 @@
   "caption": "One of my go-to easy dinners that I make all the time 🤎 One Pan Creamy BBQ chicken & potatoes, you need to try this one!😮‍💨 Here’s What I Used👇🏽 For the chicken: Chicken breast, diced 1 bell pepper, chopped 1 onion, chopped 2-3 cloves garlic 1–2 tbsp BBQ sauce 1 tsp onion powder 1 tsp garlic powder 1 tsp smoked paprika 1 tsp dried oregano Salt & black pepper Splash of chicken stock Cream cheese Grated cheddar cheese For the potatoes: Baby potatoes, diced Olive oil Salt Dried oregano To Finish: Grated cheddar cheese BBQ sauce drizzle",
   "plays": 5400000,
   "likes": 358900,
-  "seconds": 60
+  "seconds": 60,
+  "ingredients": [
+   {
+    "qty": "",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1",
+    "item": "peppers",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "3 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "BBQ sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "onion powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "smoked paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "oregano",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "chicken stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "cream cheese",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "cheddar",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "baby potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7533182690124729622",
@@ -613,7 +3998,75 @@
   "caption": "Creamy chicken & chorizo with crispy potatoes 🥔 Can find the full recipe on my Recipe Portal 🙏 Macros per serve: 56g protein 40g fats 49g carbs 778 calories per serve 💪 Ingredients for 3 servings: 600g Chicken Thigh Fillets 2 Tbsp Taco Seasoning 1/2 Red Onion 3 Cloves of Garlic 115g Chorizo 70g Sun-dried Tomatoes 60g Baby Spinach Handful of Fresh Basil 200ml Light Cooking Cream 80ml Chicken Stock 700g Potatoes 2 Tbsp Italian Mixed Herbs 1 Tbsp Olive Oil Salt & Pepper Oven: 220°C (fan) for 30–35 mins, shake halfway. Air Fryer: 200°C for 18–22 mins, shake halfway.",
   "plays": 4700000,
   "likes": 95800,
-  "seconds": 37
+  "seconds": 37,
+  "ingredients": [
+   {
+    "qty": "600g",
+    "item": "chicken thighs",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "taco seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1/2",
+    "item": "red onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "3 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "115g",
+    "item": "chorizo",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "70g",
+    "item": "sun-dried tomatoes",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "60g",
+    "item": "spinach",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "fresh basil",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "200ml",
+    "item": "cooking cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "80ml",
+    "item": "chicken stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "700g",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "Italian herbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7613900182870035743",
@@ -624,7 +4077,110 @@
   "caption": "Cheesy crispy beef taquitos ✨ Ingredients - 1lb ground beef - 1/2 yellow onion, diced - 2 tsp garlic powder - 2 tsp onion powder - 2 tsp chili powder - 2 tsp oregano - 1 tsp cumin - 1 tsp coriander - 1 tsp paprika - 1 tsp chipotle powder - 1 tsp beef bouillon powder - Salt and pepper to taste - 2 tbsp tomato paste - Splash of water - 1/2 cup Mozzarella cheese, shredded - 1/2 cup Monterey Jack cheese, shredded - Flour tortillas Avocado sauce - 1 large avocado - 2 tbsp mayonnaise - 2 tbsp olive oil - 4 cloves garlic - 1/2 bunch of cilantro (about 1/2 cup) - Juice of 1 lime - 1 tsp adobo - Salt and pepper to taste Instructions - In a skillet over medium heat, add olive oil and diced onion and c",
   "plays": 4300000,
   "likes": 250600,
-  "seconds": 61
+  "seconds": 61,
+  "ingredients": [
+   {
+    "qty": "1 lb",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1/2",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "onion powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "chilli powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "oregano",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "cumin",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "ground coriander",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "chipotle powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "beef stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1/2 cup",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1/2 cup",
+    "item": "Monterey Jack",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "flour tortillas",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "1",
+    "item": "avocados",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "mayonnaise",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "4 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "fresh coriander",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "limes",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7622256409723407638",
@@ -635,7 +4191,70 @@
   "caption": "Beyti Kebab Wrap Skewers Juicy, cheesy and incredibly delicious 🤤 Perfect for dinner, snacks or parties. Ingredients • 500 g ground beef • 1 small onion (finely chopped) • 1 tsp paprika • Salt & pepper • 1 tsp garlic powder • 1 tbsp tomato paste • Fresh herbs (parsley or cilantro) • Tortillas / wraps • Mozzarella cheese • Wooden skewers Butter sauce • 30 g butter • 1 tsp paprika • ½ tsp chili flakes • Salt • Fresh herbs Garlic yogurt dip • 3 tbsp yogurt • ½ tsp garlic powder • Salt & pepper • Fresh herbs Instructions Mix ground beef with spices, onion, tomato paste and herbs Spread the mixture on tortillas Add mozzarella cheese Roll tightly and cut into pieces Place on skewers Bake at 200°C ",
   "plays": 3500000,
   "likes": 41100,
-  "seconds": 20
+  "seconds": 20,
+  "ingredients": [
+   {
+    "qty": "500g",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "flour tortillas",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "wooden skewers",
+    "aisle": "Other"
+   },
+   {
+    "qty": "30g",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "3 tbsp",
+    "item": "Greek yoghurt",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7632028011335912717",
@@ -646,7 +4265,65 @@
   "caption": "Hands down the easiest and crispiest homemade kebabs. Made in no time. Perfect for family dinners and meal prep for the week!! 🍢🔥 recipe in bio! 🔥 Crispy Kebab Wraps (No Grill Needed) Serves: 5–6",
   "plays": 3300000,
   "likes": 74300,
-  "seconds": 18
+  "seconds": 18,
+  "ingredients": [
+   {
+    "qty": "500g",
+    "item": "chicken thighs",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "Greek yoghurt",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "cumin",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "lemons",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "flatbreads",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "lettuce",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "tomatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "red onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "garlic sauce",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7630913409986497815",
@@ -657,7 +4334,50 @@
   "caption": "Steak pasta = the ultimate uni treat dinner 💖❤️‍🔥⭐️💕🌱🍒🌷🌿🫐🥣 recipe will be on my substack on Sunday 🥰",
   "plays": 3300000,
   "likes": 130900,
-  "seconds": 31
+  "seconds": 31,
+  "ingredients": [
+   {
+    "qty": "1",
+    "item": "ribeye steak",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "300g",
+    "item": "pasta",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "3 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "200ml",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "spinach",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7368941286243454240",
@@ -668,7 +4388,45 @@
   "caption": "Your sign to make homeamde nanods burgers!😮‍💨🤤🔥",
   "plays": 3300000,
   "likes": 209900,
-  "seconds": 36
+  "seconds": 36,
+  "ingredients": [
+   {
+    "qty": "4",
+    "item": "chicken thighs",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "peri-peri sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "4",
+    "item": "brioche buns",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "",
+    "item": "lettuce",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "cheese slices",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "mayonnaise",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "halloumi",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7569753627028475191",
@@ -679,7 +4437,80 @@
   "caption": "20 Minute Dinner Idea 🫣 Recipe: Cuban Picadillo 1 Tbsp olive oil 1 white onion, finely chopped 1 green bell pepper, finely chopped 1 ½ lbs ground beef 1 tsp Sazon 1/2 tsp cumin 1/2 tsp dried oregano 1 tsp paprika 1 bay leaf (optional) 2 tbsp tomato paste 3 cloves minced garlic 1 cup chopped green olives 4-8 oz vegetable broth (depending if you want it “brothy”)",
   "plays": 3200000,
   "likes": 132100,
-  "seconds": 64
+  "seconds": 64,
+  "ingredients": [
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "green peppers",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1.5 lb",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "sazón seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "cumin",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "oregano",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1",
+    "item": "bay leaves",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "3 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1 cup",
+    "item": "green olives",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "vegetable stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "rice",
+    "aisle": "Pasta, rice & noodles"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7530078880095309072",
@@ -690,7 +4521,55 @@
   "caption": "30 days of easy family dinners 1/30 – One-pan Chicken and Broccoli Lasagne One-pan creamy lasagne. No layering. No béchamel. No fuss. This recipe is rich, cheesy, and comforting – and it all happens in one pan, right on the stove. The lasagne sheets cook directly in the creamy chicken and broccoli sauce, then it’s finished under the grill with golden mozzarella. You’ll find this one on my website (link in bio) – and it’s also in my new cookbook Simple Dinners Every Day, filled with 100+ recipes made for busy weeknights, chaotic schedules and everything in between! Pre-orders are open now – and because retailer quantities are locked in early, the best way to guarantee your copy is to pre-orde",
   "plays": 3200000,
   "likes": 68200,
-  "seconds": 46
+  "seconds": 46,
+  "ingredients": [
+   {
+    "qty": "2",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1 head",
+    "item": "broccoli",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "8",
+    "item": "lasagne sheets",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "300ml",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "500ml",
+    "item": "chicken stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7661973935776369942",
@@ -701,7 +4580,50 @@
   "caption": "Cheeseburger bowl 😍",
   "plays": 3100000,
   "likes": 131100,
-  "seconds": 20
+  "seconds": 20,
+  "ingredients": [
+   {
+    "qty": "500g",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "rice",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "",
+    "item": "lettuce",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "cheddar",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "gherkins",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "tomatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "burger sauce",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7468007703579774240",
@@ -712,7 +4634,80 @@
   "caption": "Cheesy Bolognese Hotpot I love a bolognese, we have it a lot. It's just an easy dinner that I know everyone's going to eat...but sometimes it gets a bit boring and I just fancy a bit of a change This bolognese hotpot was exactly what I needed this week. The potatoes soaked in all the lovely beef juices and that cheesy top is just everything 🥹 We just had this with some veg, but if you want to make it go a bit further and you don't mind double carbing...have it with some garlic bread! I've written up the recipe for this below, I would love to know if you're going to try it! A x 450g maris piper potatoes Oil for frying 1 onion finely chopped 1/2 courgette finely chopped 1 carrot peeled and fin",
   "plays": 3100000,
   "likes": 43900,
-  "seconds": 61
+  "seconds": 61,
+  "ingredients": [
+   {
+    "qty": "450g",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "vegetable oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1/2",
+    "item": "courgette",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "carrots",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "500g",
+    "item": "beef mince",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1 tin",
+    "item": "chopped tomatoes",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "beef stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "Worcestershire sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "mixed herbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "cheddar",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7714010571057696030",
@@ -723,7 +4718,60 @@
   "caption": "10 minute Thai peanut noodles! Full recipe in my bio :)",
   "plays": 3000000,
   "likes": 212700,
-  "seconds": 22
+  "seconds": 22,
+  "ingredients": [
+   {
+    "qty": "200g",
+    "item": "noodles",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "3 tbsp",
+    "item": "peanut butter",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "soy sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1",
+    "item": "limes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "honey",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "sriracha",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "spring onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "peanuts",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "sesame oil",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7676257794353351950",
@@ -734,7 +4782,90 @@
   "caption": "we are SO obsessed with these cowboy butter steak & potato bowls🥩🌿🧈juicy steak bites tossed in cowboy butter on top of a bed of crispy, cheesy potatoes! for the full step-by-step instructions, visit my link in bio✨ Ingredients: - 4 russet potatoes - 20 oz strip steak - 3 1/2 tsps salt - 3 tsps black pepper - 3 tbsps avocado oil - 12 tbsps butter - 1 shallot - 6 cloves garlic - 3 1/2 tsps smoked paprika - 2 tsps onion powder - 2 tsps garlic powder - 1 lemon - 1 tbsp Dijon mustard - 3 tbsps parsley - 3 tbsps chives - 1 1/2 tsps red pepper flakes - 1 tsp dried thyme - 1/2 cup shredded cheddar cheese",
   "plays": 2000000,
   "likes": 178100,
-  "seconds": 88
+  "seconds": 88,
+  "ingredients": [
+   {
+    "qty": "4",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "20 oz",
+    "item": "strip steak",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "3 tbsp",
+    "item": "avocado oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "12 tbsp",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1",
+    "item": "shallots",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "6 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "smoked paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "onion powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1",
+    "item": "lemons",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "Dijon mustard",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "chives",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "dried thyme",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1/2 cup",
+    "item": "cheddar",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7656893981913140502",
@@ -745,7 +4876,35 @@
   "caption": "AIR FRYER CHEESY BEAN & SAUSAGE JACKET POTATO 🌟🧀🥔 the ultimate comfort food dinner that’s crispy on the outside, fluffy in the middle and loaded with gooey mozzarella, baked beans and sausages 🤤 honestly one of the easiest high comfort meals you can make in the air fryer! 🛒 INGREDIENTS 🥔 1 large baking potato (I used 🧈 Butter 🧂 Salt & pepper 🧀 Mozzarella cheese 🌭 Chopped sausages ( lean pork sausages) 🫘 UK & Ireland Baked beans ALWAYS 👩‍🍳 METHOD 1️⃣ Air fry your jacket potato at 200°C for 40-50 minutes until crispy outside and soft in the middle. 2️⃣ Slice open the potato, add butter, salt and pepper, then mash it all together into a fluffy potato bowl. 3️⃣ Add mozzarella into the hot potato",
   "plays": 2000000,
   "likes": 201000,
-  "seconds": 32
+  "seconds": 32,
+  "ingredients": [
+   {
+    "qty": "1",
+    "item": "baking potato",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "pork sausages",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1 tin",
+    "item": "baked beans",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7549241349128686870",
@@ -756,7 +4915,50 @@
   "caption": "Pizza Quesadilla 🍕 Ingredients (1 serving): 1 wrap 3 tbsp tomato pasata 50g mozzarella Pepperoni slices 2 tsp honey Chilli flakes Oregano Salt Black pepper 1 tsp butter ——— Method: 1. Mix the tomato pasata with the salt, black pepper and oregano. Then spread it over your wrap 2. Top one half of the wrap with the mozzarella and pepperoni. Sprinkle some chilli flakes on top and drizzle the honey. Fold the it in half 3. Get your pan over a medium heat. Add a small amount of oil, then place your quesadilla into the pan. Cook for 30 seconds on each side, then add the butter and cook for 1 minute on each side. 4. Remove from the pan once crispy, cut it into slices, then enjoy. Lovely!",
   "plays": 1900000,
   "likes": 95900,
-  "seconds": 61
+  "seconds": 61,
+  "ingredients": [
+   {
+    "qty": "1",
+    "item": "flour tortillas",
+    "aisle": "Bakery"
+   },
+   {
+    "qty": "3 tbsp",
+    "item": "passata",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "50g",
+    "item": "mozzarella",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "pepperoni",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "2 tsp",
+    "item": "honey",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "oregano",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 tsp",
+    "item": "butter",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7686163722343107871",
@@ -767,7 +4969,95 @@
   "caption": "Quick & Easy Butter Chicken! Full recipe is in my bio :) I’d highly recommend making the authentic version of this dish if you have the chance, it is SO worth it. But this recipe still tastes great, is much simpler, and has ingredients that you will most likely use again! For the Chicken: 3 - 4 chicken thighs 1 tbsp olive oil 1 tsp salt 1 tbsp garam masala 1 tsp turmeric 1 tsp garlic powder 1/2 tsp cumin 1/2 tsp paprika 1/2 tsp coriander 1 cup plain yogurt 1/2 lemon For the Sauce: 1 tbsp olive oil, if needed 2 garlic cloves 2 tsp ginger 1/2 yellow onion 2 tbsp butter 14 oz crushed tomatoes 1 tsp salt 1 tbsp garam masala 1 tsp turmeric 1/2 tsp cumin 1/2 tsp paprika 1/2 tsp coriander 1 cup hea",
   "plays": 1900000,
   "likes": 112600,
-  "seconds": 31
+  "seconds": 31,
+  "ingredients": [
+   {
+    "qty": "4",
+    "item": "chicken thighs",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "garam masala",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "turmeric",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "cumin",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "ground coriander",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 cup",
+    "item": "plain yoghurt",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1",
+    "item": "lemons",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 tsp",
+    "item": "ginger",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1/2",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1 tin",
+    "item": "chopped tomatoes",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 cup",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "rice",
+    "aisle": "Pasta, rice & noodles"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7649439152542338326",
@@ -778,7 +5068,80 @@
   "caption": "Crispy Chilli Beef👨‍🍳 Ingredients: Beef Strips 1tsp garlic puree 1tsp soy sauce cornflour sauce: 4tbsp ketchup 3tbsp sweet chilli 1.5tbsp honey 1tbsp rice wine vinegar 1tbsp dark soy 1tsp garlic puree 1tsp ginger puree Instructions: Fry the coated beef in oil until nice and crispy, then set aside to dry on a paper towel. Whilst the beef is cooking, mix together all the ingredients for the sauce. Now fry off your garlic and veg until fragrant and soft. Add the sauce and reduce slightly. Add the beef Mix well. Garnish with sesame and green onion. Enjoy😋 I’d normally add chilli’s to this dish for an extra kick but I didn’t have any. Would recommend 30 minute quick dinner meal crispy easy steak ",
   "plays": 1800000,
   "likes": 71100,
-  "seconds": 17
+  "seconds": 17,
+  "ingredients": [
+   {
+    "qty": "",
+    "item": "beef strips",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "soy sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "cornflour",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "4 tbsp",
+    "item": "ketchup",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "3 tbsp",
+    "item": "sweet chilli sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1.5 tbsp",
+    "item": "honey",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "rice vinegar",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "dark soy sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "ginger",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "peppers",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "sesame seeds",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "spring onions",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7489468035783347487",
@@ -789,7 +5152,65 @@
   "caption": "Better than takeout and ready in minutes—this chicken lo mein is a must-try!",
   "plays": 1500000,
   "likes": 17600,
-  "seconds": 47
+  "seconds": 47,
+  "ingredients": [
+   {
+    "qty": "250g",
+    "item": "egg noodles",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "2",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1",
+    "item": "peppers",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1",
+    "item": "carrots",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "beansprouts",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "soy sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "oyster sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "sesame oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "ginger",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "spring onions",
+    "aisle": "Fruit & veg"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7705149084537064737",
@@ -800,7 +5221,75 @@
   "caption": "HOT HONEY CHORIZO ORZO✨ Creamy orzo with crispy chorizo and a drizzle of hot honey. All cooked together in ONE POT for the easiest cosy dinner with a little sweet heat. Honestly, so good & less dishes so win win!!!♥️ Ingredients (serves 5-6) • 500g orzo • 300g cooking chorizo • 1 large onion • 4 garlic cloves • 2 tbsp tomato purée • 2 tsp smoked paprika • 1 tsp garlic powder • 1 tsp Italian seasoning • 800ml chicken stock (plus extra if needed) • 150ml double cream • 50g Parmesan • 2–3 tbsp hot honey • Chilli flakes (optional) • Salt and black pepper 👩🏼‍🍳 1. Add the diced chorizo to a large pan and fry until crispy. Remove around a third and set aside for toppings 2. To your chorizo add the ",
   "plays": 1500000,
   "likes": 72400,
-  "seconds": 43
+  "seconds": 43,
+  "ingredients": [
+   {
+    "qty": "500g",
+    "item": "orzo",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "300g",
+    "item": "chorizo",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "4 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "2 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "2 tsp",
+    "item": "smoked paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "Italian herbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "800ml",
+    "item": "chicken stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "150ml",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "50g",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "3 tbsp",
+    "item": "hot honey",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "chilli flakes",
+    "aisle": "Herbs, spices & baking"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7709956411060522270",
@@ -811,7 +5300,40 @@
   "caption": "I’ve made Mississippi roast a bunch of ways this is the first time there wasn’t much liquid left so definitely don’t do high for 6 hrs. That recipe lied lol 1 chuck roast 1/4 cup pepper juice 1 packet au jus 1 packet ranch 1 stick butter Serve with rice, French bread or potatoes",
   "plays": 1400000,
   "likes": 26800,
-  "seconds": 54
+  "seconds": 54,
+  "ingredients": [
+   {
+    "qty": "1",
+    "item": "chuck roast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "1/4 cup",
+    "item": "pepperoncini juice",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "1 packet",
+    "item": "au jus mix",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 packet",
+    "item": "ranch seasoning",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "1 stick",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "rice",
+    "aisle": "Pasta, rice & noodles"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7573340539404209430",
@@ -822,7 +5344,50 @@
   "caption": "Filled Yorkshire puddings have to be on your list of things to make this winter! Filled with creamy mash, stuffing and finished with some honey glazed pigs and blankets on top! And gravy of course🤭",
   "plays": 1300000,
   "likes": 69700,
-  "seconds": 40
+  "seconds": 40,
+  "ingredients": [
+   {
+    "qty": "",
+    "item": "giant Yorkshire puddings",
+    "aisle": "Frozen"
+   },
+   {
+    "qty": "",
+    "item": "potatoes",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "butter",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "milk",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "1 box",
+    "item": "stuffing mix",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "pigs in blankets",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "honey",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "gravy granules",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "typical"
  },
  {
   "id": "7551190692589030711",
@@ -833,7 +5398,55 @@
   "caption": "Creamy Chicken & Orzo 🍗🍅 📝 Recipe: -2 chicken breasts -3/4 c. orzo -1 tbsp. tomato paste -4 oz. cream -1 handful spinach -1/4 onion -1/2 c. chicken broth -paprika -parmesan Should we add this recipe to Jow? 👩‍🍳 Comment and let us know if you'd add this to your weekly menu! 💬 fyp",
   "plays": 1100000,
   "likes": 10200,
-  "seconds": 29
+  "seconds": 29,
+  "ingredients": [
+   {
+    "qty": "2",
+    "item": "chicken breast",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "3/4 cup",
+    "item": "orzo",
+    "aisle": "Pasta, rice & noodles"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "115ml",
+    "item": "double cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "spinach",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1/4",
+    "item": "onions",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1/2 cup",
+    "item": "chicken stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7466441667529297174",
@@ -844,7 +5457,30 @@
   "caption": "Best go-to on busy dayss 🥟 | Dumplings with a little twist Ingredients: •Frozed dumplings •Soy liquid: 1/4 parts soy sauce & 3/4 parts water, enough to cover the dumplings •Dipping sauce: Sour cream + Sweet chilli sauce + Soy sauce Recipe: 1. Fry dumplings until one side is golden 2. Submerge dumplings in the soy liquid & let simmer for 7min 3. Mix together sour cream, sweet chilli sauce and soy for the dipping sauce (measure by taste) 4. Drain away the soy liquid and fry the dumplings for another 3min 5. You’re donee",
   "plays": 809400,
   "likes": 47700,
-  "seconds": 37
+  "seconds": 37,
+  "ingredients": [
+   {
+    "qty": "1 bag",
+    "item": "frozen dumplings",
+    "aisle": "Frozen"
+   },
+   {
+    "qty": "",
+    "item": "soy sauce",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "",
+    "item": "sour cream",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "",
+    "item": "sweet chilli sauce",
+    "aisle": "Tins, jars & sauces"
+   }
+  ],
+  "ingredientsFrom": "caption"
  },
  {
   "id": "7629390433394707734",
@@ -855,6 +5491,69 @@
   "caption": "Creamy Paprika Chicken 😍😍 Ingredients for 3 portions - 6 chicken thigh fillets coated with smoked paprika, garlic powder, mixed Italian herbs and salt (2 chicken thighs per person) - Olive oil for frying - 3 cloves garlic - 1 tbsp tomato puree - 300ml chicken stock (I used half a Kallo stock cube) - 100g crème fraiche - 2 small handfuls kale - 8g parsley - 40g grated Parmesan",
   "plays": 571600,
   "likes": 7818,
-  "seconds": 61
+  "seconds": 61,
+  "ingredients": [
+   {
+    "qty": "6",
+    "item": "chicken thighs",
+    "aisle": "Meat & fish"
+   },
+   {
+    "qty": "",
+    "item": "smoked paprika",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "garlic powder",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "Italian herbs",
+    "aisle": "Herbs, spices & baking"
+   },
+   {
+    "qty": "",
+    "item": "olive oil",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "3 cloves",
+    "item": "garlic",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "1 tbsp",
+    "item": "tomato purée",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "300ml",
+    "item": "chicken stock",
+    "aisle": "Tins, jars & sauces"
+   },
+   {
+    "qty": "100g",
+    "item": "crème fraîche",
+    "aisle": "Fridge"
+   },
+   {
+    "qty": "2 handfuls",
+    "item": "kale",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "",
+    "item": "fresh parsley",
+    "aisle": "Fruit & veg"
+   },
+   {
+    "qty": "40g",
+    "item": "parmesan",
+    "aisle": "Fridge"
+   }
+  ],
+  "ingredientsFrom": "caption"
  }
 ]

@@ -39,6 +39,10 @@ struct RootView: View {
                 .tabItem { Label("Shortlist", systemImage: "heart.fill") }
                 .badge(store.shortlistCount)
                 .tag(1)
+            ShoppingView()
+                .tabItem { Label("Shop", systemImage: "cart.fill") }
+                .badge(store.shoppingLeft)
+                .tag(3)
             TogetherView()
                 .tabItem { Label("Together", systemImage: "person.2.fill") }
                 .badge(partner.paired ? partner.matches(with: store.history).count : 0)

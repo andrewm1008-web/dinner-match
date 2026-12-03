@@ -55,6 +55,8 @@ struct RecipeDetail: View {
                     }
                     .controlSize(.large)
 
+                    IngredientsCard(recipe: recipe)
+
                     VStack(alignment: .leading, spacing: 8) {
                         Text("From the caption").font(.headline)
                         if recipe.caption.isEmpty {

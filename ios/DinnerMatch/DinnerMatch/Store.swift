@@ -12,6 +12,9 @@ struct Recipe: Codable, Identifiable, Hashable {
     var likes: Int
     var seconds: Int
     var mine: Bool?
+    var ingredients: [Ingredient]?
+    /// "caption" when the list came from the creator; "typical" when it's the usual ingredients for the dish.
+    var ingredientsFrom: String?
 
     var tiktokURL: URL { URL(string: "https://www.tiktok.com/@\(user)/video/\(id)")! }
     var isMine: Bool { mine ?? false }
@@ -31,6 +34,12 @@ struct Recipe: Codable, Identifiable, Hashable {
     }
 }
 
+struct Ingredient: Codable, Hashable {
+    let qty: String
+    let item: String
+    let aisle: String
+}
+
 enum Verdict: String, Codable { case yes, no, up }
 
 struct Decision: Codable, Hashable {
@@ -44,6 +53,10 @@ private struct Saved: Codable {
     var mine: [Recipe] = []
     var onboarded = false
     var category = "All"
+    // Added later, so optional for older saves.
+    var shopping: [String]?
+    var ticked: [String]?
+    var extras: [String]?
 }
 
 @Observable
@@ -56,6 +69,12 @@ final class Store {
     private(set) var mine: [Recipe] = [] { didSet { persist() } }
     var onboarded = false { didSet { persist() } }
     var category = "All" { didSet { persist() } }
+    /// Recipes whose ingredients are on the shopping list, in the order they were added.
+    private(set) var shopping: [String] = [] { didSet { persist() } }
+    /// Shopping list lines that have been ticked off (by `ShopLine.key`).
+    private(set) var ticked: Set<String> = [] { didSet { persist() } }
+    /// Things typed in by hand.
+    private(set) var extras: [String] = [] { didSet { persist() } }
 
     /// Which way the top card should fly when it leaves. Set just before a decision.
     var exit: Verdict = .no
@@ -82,13 +101,17 @@ final class Store {
             mine = saved.mine
             onboarded = saved.onboarded
             category = saved.category
+            shopping = saved.shopping ?? []
+            ticked = Set(saved.ticked ?? [])
+            extras = saved.extras ?? []
         }
         loading = false
     }
 
     private func persist() {
         guard !loading else { return }
-        let saved = Saved(history: history, mine: mine, onboarded: onboarded, category: category)
+        let saved = Saved(history: history, mine: mine, onboarded: onboarded, category: category,
+                          shopping: shopping, ticked: Array(ticked), extras: extras)
         if let data = try? JSONEncoder().encode(saved) { UserDefaults.standard.set(data, forKey: key) }
     }
 
@@ -157,6 +180,93 @@ final class Store {
     func removeAdded(_ id: String) {
         mine.removeAll { $0.id == id }
         history.removeAll { $0.id == id }
+    }
+}
+
+// MARK: Shopping list
+
+struct ShopLine: Identifiable, Hashable {
+    let key: String
+    let item: String
+    let amounts: [String]
+    let recipes: [String]
+    var id: String { key }
+}
+
+extension Store {
+    static let aisleOrder = ["Fruit & veg", "Meat & fish", "Fridge", "Bakery", "Pasta, rice & noodles",
+                             "Tins, jars & sauces", "Frozen", "Herbs, spices & baking", "Other", "Added by you"]
+
+    var shoppingRecipes: [Recipe] { shopping.compactMap { recipe($0) } }
+
+    func onList(_ id: String) -> Bool { shopping.contains(id) }
+
+    func addToList(_ id: String) {
+        guard !shopping.contains(id), recipe(id)?.ingredients?.isEmpty == false else { return }
+        shopping.append(id)
+    }
+
+    func removeFromList(_ id: String) { shopping.removeAll { $0 == id } }
+
+    func toggleTick(_ key: String) {
+        if ticked.contains(key) { ticked.remove(key) } else { ticked.insert(key) }
+    }
+
+    func addExtra(_ text: String) {
+        let t = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !t.isEmpty, !extras.contains(where: { $0.caseInsensitiveCompare(t) == .orderedSame }) else { return }
+        extras.append(t)
+    }
+
+    func removeExtra(_ text: String) { extras.removeAll { $0 == text }; ticked.remove("extra:" + text.lowercased()) }
+
+    func clearTicked() {
+        let done = ticked
+        extras.removeAll { done.contains("extra:" + $0.lowercased()) }
+        ticked = []
+    }
+
+    func clearList() { shopping = []; extras = []; ticked = [] }
+
+    /// Every ingredient for the chosen recipes, merged by name and grouped by aisle.
+    var shoppingAisles: [(aisle: String, lines: [ShopLine])] {
+        var lines: [String: (item: String, aisle: String, amounts: [String], recipes: [String])] = [:]
+        var order: [String] = []
+        for r in shoppingRecipes {
+            for ing in r.ingredients ?? [] {
+                let key = ing.item.lowercased()
+                if lines[key] == nil { lines[key] = (ing.item, ing.aisle, [], []); order.append(key) }
+                if !ing.qty.isEmpty { lines[key]!.amounts.append(ing.qty) }
+                if !lines[key]!.recipes.contains(r.name) { lines[key]!.recipes.append(r.name) }
+            }
+        }
+        var grouped: [String: [ShopLine]] = [:]
+        for key in order {
+            let l = lines[key]!
+            grouped[l.aisle, default: []].append(ShopLine(key: key, item: l.item, amounts: l.amounts, recipes: l.recipes))
+        }
+        if !extras.isEmpty {
+            grouped["Added by you"] = extras.map { ShopLine(key: "extra:" + $0.lowercased(), item: $0, amounts: [], recipes: []) }
+        }
+        let known = Set(Self.aisleOrder)
+        let names = Self.aisleOrder + grouped.keys.filter { !known.contains($0) }.sorted()
+        return names.compactMap { a in grouped[a].map { (a, $0.sorted { $0.item.localizedCaseInsensitiveCompare($1.item) == .orderedAscending }) } }
+    }
+
+    var shoppingLeft: Int {
+        shoppingAisles.reduce(0) { $0 + $1.lines.filter { !ticked.contains($0.key) }.count }
+    }
+
+    var shoppingText: String {
+        var out = "Shopping list"
+        if !shoppingRecipes.isEmpty { out += " for " + shoppingRecipes.map(\.name).joined(separator: ", ") }
+        for group in shoppingAisles {
+            let open = group.lines.filter { !ticked.contains($0.key) }
+            guard !open.isEmpty else { continue }
+            out += "\n\n" + group.aisle.uppercased()
+            for l in open { out += "\n• " + l.item + (l.amounts.isEmpty ? "" : " (" + l.amounts.joined(separator: " + ") + ")") }
+        }
+        return out
     }
 }
 
