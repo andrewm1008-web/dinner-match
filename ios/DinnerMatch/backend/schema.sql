@@ -23,8 +23,18 @@ create table if not exists dm_swipes (
   foreign key (code, member) references dm_members (code, member) on delete cascade
 );
 
+-- One shared shopping list per pair. "version" goes up by one on every save,
+-- so two phones can tell when the other one has changed it.
+create table if not exists dm_lists (
+  code       text primary key,
+  data       jsonb not null default '{}'::jsonb,
+  version    bigint not null default 0,
+  updated_at timestamptz not null default now()
+);
+
 alter table dm_members enable row level security;
 alter table dm_swipes  enable row level security;
+alter table dm_lists   enable row level security;
 
 -- Join (or create) a pair. At most two people per code.
 create or replace function dm_join(p_code text, p_member uuid, p_name text, p_create boolean)
@@ -72,11 +82,39 @@ returns jsonb language sql security definer set search_path = public as $$
   end
 $$;
 
--- Leave a pair and delete your swipes.
+-- Leave a pair and delete your swipes. The list goes when nobody is left.
 create or replace function dm_leave(p_code text, p_member uuid)
 returns void language sql security definer set search_path = public as $$
   delete from dm_members where code = p_code and member = p_member;
+  delete from dm_lists where code = p_code and not exists (select 1 from dm_members where code = p_code);
 $$;
 
+-- The pair's shopping list: {data, version}, or null if you're not in the pair.
+create or replace function dm_list_get(p_code text, p_member uuid)
+returns jsonb language sql security definer set search_path = public as $$
+  select case when not exists (select 1 from dm_members where code = p_code and member = p_member) then null
+  else coalesce((select jsonb_build_object('data', data, 'version', version) from dm_lists where code = p_code),
+                jsonb_build_object('data', '{}'::jsonb, 'version', 0))
+  end
+$$;
+
+-- Save the list if nobody else changed it since p_base. Otherwise send back
+-- theirs ({ok: false, data, version}) so the phone can combine the two and retry.
+create or replace function dm_list_put(p_code text, p_member uuid, p_data jsonb, p_base bigint)
+returns jsonb language plpgsql security definer set search_path = public as $$
+declare cur dm_lists;
+begin
+  if not exists (select 1 from dm_members where code = p_code and member = p_member) then return null; end if;
+  if length(p_data::text) > 200000 then return jsonb_build_object('ok', false, 'error', 'too_big'); end if;
+  insert into dm_lists (code) values (p_code) on conflict (code) do nothing;
+  select * into cur from dm_lists where code = p_code for update;
+  if cur.version <> p_base then
+    return jsonb_build_object('ok', false, 'data', cur.data, 'version', cur.version);
+  end if;
+  update dm_lists set data = p_data, version = cur.version + 1, updated_at = now() where code = p_code;
+  return jsonb_build_object('ok', true, 'version', cur.version + 1);
+end $$;
+
 grant execute on function dm_join(text, uuid, text, boolean), dm_swipe(text, uuid, jsonb),
-  dm_state(text, uuid), dm_leave(text, uuid) to anon;
+  dm_state(text, uuid), dm_leave(text, uuid), dm_list_get(text, uuid),
+  dm_list_put(text, uuid, jsonb, bigint) to anon;

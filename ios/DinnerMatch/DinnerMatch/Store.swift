@@ -70,11 +70,20 @@ final class Store {
     var onboarded = false { didSet { persist() } }
     var category = "All" { didSet { persist() } }
     /// Recipes whose ingredients are on the shopping list, in the order they were added.
-    private(set) var shopping: [String] = [] { didSet { persist() } }
+    private(set) var shopping: [String] = [] { didSet { persist(); listChanged() } }
     /// Shopping list lines that have been ticked off (by `ShopLine.key`).
-    private(set) var ticked: Set<String> = [] { didSet { persist() } }
+    private(set) var ticked: Set<String> = [] { didSet { persist(); listChanged() } }
     /// Things typed in by hand.
-    private(set) var extras: [String] = [] { didSet { persist() } }
+    private(set) var extras: [String] = [] { didSet { persist(); listChanged() } }
+
+    /// Told whenever the shopping list changes here, so a partner can get it.
+    @ObservationIgnored var onListChange: (() -> Void)?
+    @ObservationIgnored private var applyingShared = false
+
+    private func listChanged() {
+        guard !loading, !applyingShared else { return }
+        onListChange?()
+    }
 
     /// Which way the top card should fly when it leaves. Set just before a decision.
     var exit: Verdict = .no
@@ -185,6 +194,21 @@ final class Store {
 
 // MARK: Shopping list
 
+/// The shopping list as it travels between partners.
+struct ShoppingSnapshot: Codable, Equatable {
+    var recipes: [String] = []
+    var ticked: [String] = []
+    var extras: [String] = []
+
+    /// Keeps everything either side has: used when both changed the list at once.
+    func merged(with other: ShoppingSnapshot) -> ShoppingSnapshot {
+        func union(_ a: [String], _ b: [String]) -> [String] { a + b.filter { !a.contains($0) } }
+        return ShoppingSnapshot(recipes: union(recipes, other.recipes),
+                                ticked: union(ticked, other.ticked).sorted(),
+                                extras: union(extras, other.extras))
+    }
+}
+
 struct ShopLine: Identifiable, Hashable {
     let key: String
     let item: String
@@ -195,9 +219,23 @@ struct ShopLine: Identifiable, Hashable {
 
 extension Store {
     static let aisleOrder = ["Fruit & veg", "Meat & fish", "Fridge", "Bakery", "Pasta, rice & noodles",
-                             "Tins, jars & sauces", "Frozen", "Herbs, spices & baking", "Other", "Added by you"]
+                             "Tins, jars & sauces", "Frozen", "Herbs, spices & baking", "Other", "Extras"]
 
     var shoppingRecipes: [Recipe] { shopping.compactMap { recipe($0) } }
+
+    var shoppingSnapshot: ShoppingSnapshot {
+        ShoppingSnapshot(recipes: shopping, ticked: ticked.sorted(), extras: extras)
+    }
+
+    /// Replaces the list with the shared one, without echoing it back.
+    func applyShared(_ s: ShoppingSnapshot) {
+        guard s != shoppingSnapshot else { return }
+        applyingShared = true
+        shopping = s.recipes
+        ticked = Set(s.ticked)
+        extras = s.extras
+        applyingShared = false
+    }
 
     func onList(_ id: String) -> Bool { shopping.contains(id) }
 
@@ -246,7 +284,7 @@ extension Store {
             grouped[l.aisle, default: []].append(ShopLine(key: key, item: l.item, amounts: l.amounts, recipes: l.recipes))
         }
         if !extras.isEmpty {
-            grouped["Added by you"] = extras.map { ShopLine(key: "extra:" + $0.lowercased(), item: $0, amounts: [], recipes: []) }
+            grouped["Extras"] = extras.map { ShopLine(key: "extra:" + $0.lowercased(), item: $0, amounts: [], recipes: []) }
         }
         let known = Set(Self.aisleOrder)
         let names = Self.aisleOrder + grouped.keys.filter { !known.contains($0) }.sorted()

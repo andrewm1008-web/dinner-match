@@ -2,6 +2,7 @@ import SwiftUI
 
 struct ShoppingView: View {
     @Environment(Store.self) private var store
+    @Environment(Partner.self) private var partner
     @State private var detail: Recipe?
     @State private var newItem = ""
     @State private var confirmClear = false
@@ -32,6 +33,8 @@ struct ShoppingView: View {
                 }
             }
             .navigationTitle("Shopping")
+            .refreshable { await partner.sync(history: store.history, force: true) }
+            .task { await partner.sync(history: store.history) }
             .toolbar {
                 if store.shoppingLeft > 0 {
                     ToolbarItem(placement: .topBarLeading) {
@@ -62,7 +65,9 @@ struct ShoppingView: View {
                 Image(systemName: "cart.fill").font(.system(size: 40)).foregroundStyle(.white)
                     .frame(width: 84, height: 84).background(Brand.basil, in: RoundedRectangle(cornerRadius: 24, style: .continuous))
                 Text("Your shopping list").font(Brand.display(28))
-                Text("Pick the dinners you’re cooking and every ingredient lands here, sorted by aisle.")
+                Text(partner.paired && partner.partnerName != nil
+                     ? "Pick the dinners you’re cooking and every ingredient lands here, sorted by aisle. \(partner.partnerName!) sees the same list."
+                     : "Pick the dinners you’re cooking and every ingredient lands here, sorted by aisle.")
                     .multilineTextAlignment(.center).foregroundStyle(.secondary)
                 Button { choosing = true } label: { PillLabel(text: "Choose dinners", symbol: "plus") }
                     .buttonStyle(.plain)
@@ -109,6 +114,10 @@ struct ShoppingView: View {
         } header: {
             HStack {
                 Text("Cooking")
+                if partner.paired, let name = partner.partnerName {
+                    Label("Shared with \(name)", systemImage: "person.2.fill")
+                        .labelStyle(.titleAndIcon).textCase(nil).foregroundStyle(Brand.basil)
+                }
                 Spacer()
                 Text("\(store.shoppingLeft) to buy").textCase(nil)
             }

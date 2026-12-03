@@ -32,6 +32,15 @@ final class Partner {
     private(set) var partnerSwipes: [String: Verdict] = [:]
     /// Some swipes didn't reach the server yet; send everything on the next sync.
     private var dirty = false
+    /// The version of the shared shopping list this phone last saw.
+    private var listVersion: Int64 = 0
+    /// The shopping list changed here and hasn't been saved to the pair yet.
+    private var listDirty = false
+
+    /// Hooked up to the Store: read the local shopping list, and replace it.
+    @ObservationIgnored var readList: (() -> ShoppingSnapshot)?
+    @ObservationIgnored var writeList: ((ShoppingSnapshot) -> Void)?
+    @ObservationIgnored private var pushTask: Task<Void, Never>?
 
     // Live state.
     private(set) var working = false
@@ -50,6 +59,7 @@ final class Partner {
     private struct Saved: Codable {
         var memberID: UUID, myName: String, code: String?, partnerName: String?
         var partnerSwipes: [String: Verdict], dirty: Bool
+        var listVersion: Int64?, listDirty: Bool?
     }
 
     init() {
@@ -57,6 +67,7 @@ final class Partner {
            let s = try? JSONDecoder().decode(Saved.self, from: data) {
             memberID = s.memberID; myName = s.myName; code = s.code
             partnerName = s.partnerName; partnerSwipes = s.partnerSwipes; dirty = s.dirty
+            listVersion = s.listVersion ?? 0; listDirty = s.listDirty ?? false
         } else {
             persist()
         }
@@ -64,7 +75,7 @@ final class Partner {
 
     private func persist() {
         let s = Saved(memberID: memberID, myName: myName, code: code, partnerName: partnerName,
-                      partnerSwipes: partnerSwipes, dirty: dirty)
+                      partnerSwipes: partnerSwipes, dirty: dirty, listVersion: listVersion, listDirty: listDirty)
         if let data = try? JSONEncoder().encode(s) { UserDefaults.standard.set(data, forKey: key) }
     }
 
@@ -95,8 +106,10 @@ final class Partner {
                 if answer == "taken" { continue }
                 guard answer == "ok" else { problem = message(for: answer); return }
                 code = candidate; partnerName = nil; partnerSwipes = [:]; problem = nil
+                listVersion = 0; listDirty = true
                 persist()
                 await upload(history)
+                await pushList()
                 return
             }
             problem = "Couldn’t make a code. Try again."
@@ -114,6 +127,8 @@ final class Partner {
             let answer = try await join(candidate, create: false)
             guard answer == "ok" else { problem = message(for: answer); return }
             code = candidate; partnerSwipes = [:]; problem = nil
+            // Combine whatever list this phone has with the pair's list.
+            listVersion = 0; listDirty = true
             persist()
             await upload(history)
             await sync(history: history, force: true, quiet: true)
@@ -144,6 +159,73 @@ final class Partner {
             _ = try? await call("dm_leave", ["p_code": code, "p_member": memberID.uuidString])
         }
         code = nil; partnerName = nil; partnerSwipes = [:]; celebrate = nil; dirty = false; problem = nil
+        listVersion = 0; listDirty = false
+        persist()
+    }
+
+    // MARK: Shared shopping list
+
+    private func encode(_ s: ShoppingSnapshot) -> Any {
+        (try? JSONSerialization.jsonObject(with: JSONEncoder().encode(s))) ?? [String: Any]()
+    }
+
+    private func decode(_ any: Any?) -> ShoppingSnapshot {
+        guard let any, let data = try? JSONSerialization.data(withJSONObject: any),
+              let s = try? JSONDecoder().decode(ShoppingSnapshot.self, from: data) else { return ShoppingSnapshot() }
+        return s
+    }
+
+    /// Called on every local change; saves shortly after the last one.
+    func listChanged() {
+        guard paired else { return }
+        listDirty = true
+        persist()
+        pushTask?.cancel()
+        pushTask = Task {
+            try? await Task.sleep(for: .milliseconds(600))
+            guard !Task.isCancelled else { return }
+            await pushList()
+        }
+    }
+
+    /// Saves this phone's list. If the partner saved first, combines the two and tries again.
+    private func pushList(attempt: Int = 0) async {
+        guard let code, let mine = readList?() else { return }
+        do {
+            let data = try await call("dm_list_put", ["p_code": code, "p_member": memberID.uuidString,
+                                                      "p_data": encode(mine), "p_base": listVersion])
+            guard let answer = try JSONSerialization.jsonObject(with: data, options: .fragmentsAllowed) as? [String: Any] else { return }
+            let version = (answer["version"] as? NSNumber)?.int64Value ?? listVersion
+            if answer["ok"] as? Bool == true {
+                listVersion = version
+                listDirty = false
+            } else if answer["data"] != nil, attempt < 3 {
+                let combined = mine.merged(with: decode(answer["data"]))
+                writeList?(combined)
+                listVersion = version
+                await pushList(attempt: attempt + 1)
+            }
+            persist()
+        } catch {
+            // Stays dirty; the next sync tries again.
+        }
+    }
+
+    /// Picks up the partner's changes to the list.
+    private func pullList() async {
+        guard let code else { return }
+        if listDirty { await pushList(); return }
+        guard let data = try? await call("dm_list_get", ["p_code": code, "p_member": memberID.uuidString]),
+              let answer = try? JSONSerialization.jsonObject(with: data, options: .fragmentsAllowed) as? [String: Any],
+              let version = (answer["version"] as? NSNumber)?.int64Value else { return }
+        if version == 0, listVersion == 0 {
+            // Nobody has saved a list for this pair yet: share ours if there is one.
+            if let mine = readList?(), mine != ShoppingSnapshot() { listDirty = true; await pushList() }
+            return
+        }
+        guard version != listVersion else { return }
+        writeList?(decode(answer["data"]))
+        listVersion = version
         persist()
     }
 
@@ -217,6 +299,7 @@ final class Partner {
             partnerName = (state["partner"] as? String).flatMap { $0.isEmpty ? nil : $0 }
             problem = nil
             persist()
+            await pullList()
         } catch {
             problem = describe(error)
         }

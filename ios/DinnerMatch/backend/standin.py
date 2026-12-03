@@ -5,6 +5,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 members = {}  # code -> {member: name}
 swipes = {}   # (code, member) -> {recipe: verdict}
+lists = {}    # code -> {"data": {...}, "version": n}
 
 def dm_join(p_code, p_member, p_name, p_create):
     if not re.fullmatch(r'[A-Z2-9]{6}', p_code or ''): return 'bad_code'
@@ -32,9 +33,20 @@ def dm_state(p_code, p_member):
 def dm_leave(p_code, p_member):
     members.get(p_code, {}).pop(p_member, None)
     swipes.pop((p_code, p_member), None)
-    if not members.get(p_code): members.pop(p_code, None)
+    if not members.get(p_code): members.pop(p_code, None); lists.pop(p_code, None)
 
-FUNCS = {f.__name__: f for f in (dm_join, dm_swipe, dm_state, dm_leave)}
+def dm_list_get(p_code, p_member):
+    if p_member not in members.get(p_code, {}): return None
+    return lists.get(p_code, {"data": {}, "version": 0})
+
+def dm_list_put(p_code, p_member, p_data, p_base):
+    if p_member not in members.get(p_code, {}): return None
+    cur = lists.setdefault(p_code, {"data": {}, "version": 0})
+    if cur["version"] != p_base: return {"ok": False, "data": cur["data"], "version": cur["version"]}
+    cur["data"] = p_data; cur["version"] += 1
+    return {"ok": True, "version": cur["version"]}
+
+FUNCS = {f.__name__: f for f in (dm_join, dm_swipe, dm_state, dm_leave, dm_list_get, dm_list_put)}
 
 class H(BaseHTTPRequestHandler):
     def do_POST(self):

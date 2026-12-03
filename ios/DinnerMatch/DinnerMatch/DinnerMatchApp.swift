@@ -19,6 +19,9 @@ struct DinnerMatchApp: App {
     private func connect() {
         store.onSwipe = { id, verdict in Task { await partner.record(id, verdict) } }
         store.onReset = { old in Task { await partner.clearMine(old) } }
+        store.onListChange = { partner.listChanged() }
+        partner.readList = { store.shoppingSnapshot }
+        partner.writeList = { store.applyShared($0) }
     }
 }
 
